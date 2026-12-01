@@ -1,0 +1,31 @@
+{
+  "editorLastVersion": "0.6.27a",
+  "keybindPerModel": {},
+  "playerSettings": {},
+  "globalSettings": {},
+  "blockedList": {},
+  "modelProperties": {
+    "": {
+      "values": {}
+    }
+  },
+  "showLoadingInfo": true,
+  "serverSettings": {},
+  "editorSelectMouseButton": 0.0,
+  "wikiOfflineMode": false,
+  "titleScreenButton": true,
+  "keybinds": {},
+  "friendSettings": {},
+  "editorDragMouseButton": -1.0,
+  "editorMenuMouseButton": 1.0,
+  "editorRotateMouseButton": 2.0,
+  "safetyProfiles": {},
+  "editorRecentProjects": [
+    "C:\\Users\\Kira\\curseforge\\minecraft\\Instances\\New_Project+\\player_models\\Avrora.cpmproject",
+    "C:\\Users\\Kira\\curseforge\\minecraft\\Instances\\New_Project+\\player_models\\Lyca Final Product.cpmproject",
+    "C:\\Users\\Kira\\curseforge\\minecraft\\Instances\\New_Project+\\player_models\\Nyafia Final Product.cpmproject"
+  ],
+  "experimentalExport0614": true,
+  "friendList": {},
+  "selectedModel": "MECHAAXOLOTL.cpmmodel"
+}

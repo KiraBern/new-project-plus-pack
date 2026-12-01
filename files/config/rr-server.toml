@@ -1,0 +1,12 @@
+protectFirstSelection = true
+#Расы, недоступные для нового выбора. У существующих персонажей раса сохранится. Человек доступен всегда.
+disabledRaces = []
+# Default: 2.0
+# Range: 0.0 ~ 20.0
+slimeHealingEveryTwoSeconds = 2.0
+# Default: 40
+# Range: 1 ~ 100
+wraithPhaseSpiritCost = 40
+# Default: 5
+# Range: 1 ~ 100
+wraithSpiritPerSecondInDarkness = 5

@@ -1,0 +1,23 @@
+[Lycanthrope]
+	#Allow the Lycan? (True)
+	LycanAllow = true
+	#Lycan Passive cooldown (0.0)
+	LycanPassive = 0.0
+	#Lycan A1 cooldown (380.0)
+	LycanA1 = 380.0
+	#Lycan A2 cooldown (140.0)
+	LycanA2 = 140.0
+	#Lycan A3 cooldown (0.0)
+	LycanA3 = 0.0
+	#Lycan A4 cooldown (0.0)
+	LycanA4 = 0.0
+	#Lycan HP Modifier (0.0)
+	LycanHP = 0.0
+	#Lycan Height Modifier (0.0)
+	LycanHeight = 0.0
+	#Lycan Width Modifier (0.0)
+	LycanWidth = 0.0
+	#Lycan Stack Limit (256.0)
+	LycanStackLimit = 256.0
+	#Lose half of their stacks on death? (True)
+	LoseStacks = true

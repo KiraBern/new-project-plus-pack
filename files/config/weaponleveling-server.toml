@@ -1,0 +1,227 @@
+[progression]
+	#Maximum weapon level.
+	# Default: 500
+	# Range: 1 ~ 10000
+	maxLevel = 500
+	#Default requirement to move from level 0 to 1. The 500-level curve starts at 100 XP.
+	# Default: 100
+	# Range: 1 ~ 9223372036854775807
+	baseXp = 100
+	#Scales the XP every level needs, for the formula and the exact table alike. 0.5 halves the cost of every level, 2 doubles it.
+	# Default: 0.5
+	# Range: 0.01 ~ 100.0
+	xpRequirementMultiplier = 0.5
+	#Default exponential XP growth. 1.02432611896515 raises each next level by about 2.433%; level 0 to 500 needs about 680.8 million total XP.
+	# Default: 1.02432611896515
+	# Range: 1.0 ~ 100.0
+	growthFactor = 1.02432611896515
+	#Stretches the XP curve to the configured maxLevel so higher caps stay reachable: each level costs baseXp * growthFactor^(level * 500 / maxLevel). At maxLevel 500 nothing changes; at 1000 the last level costs the same as at 500 and total XP roughly doubles instead of growing exponentially. Set false to apply growthFactor per level regardless of maxLevel. Ignored while xpTable is used.
+	scaleCurveWithMaxLevel = true
+	#Optional exact per-level requirements. Entry 1 is the XP required to move from level 0 to 1. Empty uses the formula.
+	xpTable = []
+	#Allows weapons and armor to gain progression while their holder is in Creative mode.
+	allowCreativeProgress = false
+
+[identity]
+	#Percentage of the configured maximum level that permanently grants Relic identity.
+	# Default: 25
+	# Range: 1 ~ 100
+	relicLevelPercent = 25
+	#Percentage of the configured maximum level that permanently grants Legacy identity. Values below the Relic threshold are safely treated as equal to it.
+	# Default: 100
+	# Range: 1 ~ 100
+	legacyLevelPercent = 100
+
+[xp]
+	killXpEnabled = true
+	#Awards the normal kill XP for killing another player. Disabled by default; hits and damage never award XP.
+	playerKillXpEnabled = false
+	# Default: 5.0
+	# Range: 0.0 ~ 1000000.0
+	killBonus = 5.0
+	#Maximum health that awards exactly the configured kill bonus. Every vanilla and modded living entity scales linearly from this value.
+	# Default: 20.0
+	# Range: 0.1 ~ 1000000.0
+	mobHealthBaseline = 20.0
+	#Optional entity XP overrides in namespace:id=value form. Without an override, every vanilla and modded living entity scales directly from maximum health. With the default baseline, 20 maximum health = 1x the configured kill bonus.
+	entityMultipliers = []
+	#Maximum XP awarded for one eligible kill.
+	# Default: 10000
+	# Range: 0 ~ 9223372036854775807
+	maxXpPerAttack = 10000
+	#Caps actual damage tracking at the target's pre-hit health.
+	enableAntiAbuse = true
+
+[tools]
+	#Lets pickaxes, shovels and hoes gain XP by breaking blocks they are the right tool for, and mine faster as they level. Axes stay weapons and level by fighting.
+	levelingEnabled = true
+	#Tool XP per point of block hardness (stone 1.5, ores 3, obsidian 50). Mining is much faster than fighting, so the default is low: stone averages 0.15 XP, about 33 stone per zombie kill. Fractions are paid out by chance. Blocks that break instantly give nothing.
+	# Default: 0.1
+	# Range: 0.0 ~ 1000.0
+	xpPerHardness = 0.1
+	#Maximum tool XP from one broken block.
+	# Default: 50
+	# Range: 0 ~ 1000000
+	maxXpPerBlock = 50
+	#Mining efficiency a tool at the level cap adds in the main hand, growing linearly with level. Uses the vanilla mining_efficiency attribute: Efficiency I adds 2, III adds 10, V adds 26.
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	maxMiningEfficiencyBonus = 10.0
+
+[broken]
+	#When a levelable item reaches zero durability it becomes Broken (unusable, kept, repairable) instead of vanishing. Off restores vanilla: the item is destroyed and its level is lost.
+	preserveItems = true
+	#When a levelable item breaks, swap a matching unbroken item from the inventory into its place and say so in chat. Needs broken.preserveItems for the broken item to be kept.
+	autoReplace = false
+
+[shield]
+	#Lets shields gain XP from the damage they block. A levelled shield also loses durability more slowly. Needs no armor settings to be on.
+	levelingEnabled = true
+	#Share of the durability a block would cost that a shield at the level cap saves. Grows linearly with level; 0.5 means a max-level shield loses half as much durability per block.
+	# Default: 0.5
+	# Range: 0.0 ~ 0.9
+	maxDurabilitySaving = 0.5
+
+[armor]
+	#Lets equipped player armor gain XP from damage remaining after armor, enchantment, and effect mitigation. Absorption does not prevent armor XP.
+	levelingEnabled = true
+	#XP awarded to each equipped levelable armor piece per point of mitigated damage before absorption.
+	# Default: 1.0
+	# Range: 0.0 ~ 1000000.0
+	xpPerDamage = 1.0
+	#Maximum XP that one equipped armor item can gain from one damage event.
+	# Default: 10000
+	# Range: 0 ~ 9223372036854775807
+	maxXpPerDamageEvent = 10000
+	#All equipped armor pieces gain damage XP, but the piece that was hit gets this many times more.
+	# Default: 2.0
+	# Range: 1.0 ~ 100.0
+	targetedPieceXpMultiplier = 2.0
+	#Share of the XP a weapon earns that every equipped armor piece also receives (0.05 = 5%). 0 disables it.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	weaponXpShare = 0.05
+	#Applies an Armor attribute bonus for every level gained after level zero.
+	levelBonusEnabled = true
+	#Armor added per gained level. The default 0.02 gives +1 Armor for every 50 levels per piece (+10 at level 500).
+	# Default: 0.02
+	# Range: 0.0 ~ 1000000.0
+	flatBonusPerLevel = 0.02
+	#Maximum Armor bonus per piece from levels.
+	# Default: 20.0
+	# Range: 0.0 ~ 1000000.0
+	maxLevelBonus = 20.0
+
+[damage]
+	#Applies the bounded level damage curve after level zero.
+	levelBonusEnabled = true
+	#Damage multiplier reached at the configured maximum level. Default: 11.0 makes a 7-damage weapon deal about 77 damage at level 500.
+	# Default: 11.0
+	# Range: 1.0 ~ 1000000.0
+	levelBonusMaxMultiplier = 11.0
+	#Curve shape for level damage. The 500-level default of 1.05 remains gently exponential while keeping an early visible bonus.
+	# Default: 1.05
+	# Range: 0.1 ~ 10.0
+	levelBonusCurveExponent = 1.05
+
+[compatibility]
+	#Automatically levels non-vanilla, damageable items with a main-hand Attack Damage attribute. Vanilla pickaxes, shovels, and hoes stay excluded.
+	autoDetectExternalWeapons = true
+	#Item IDs that must level even without an Attack Damage attribute.
+	additionalWeaponItems = []
+	#Item IDs excluded from leveling even when automatic compatibility detects them.
+	excludedWeaponItems = []
+
+[notification]
+	#One of: seal, actionbar, chat, off. Seal and actionbar use the compact level-up toast; chat posts a message.
+	levelUp = "seal"
+
+[commands]
+	#Vanilla permission level required for /weaponlevel commands. 2 is the normal operator level.
+	# Default: 2
+	# Range: 0 ~ 4
+	permissionLevel = 2
+	#Allows operators to change the supported server settings from the Weapon Leveling menu.
+	allowInGameConfiguration = true
+	#Allows exact level changes and relative level changes through /weaponlevel.
+	allowLevelCommands = true
+	#Allows /weaponlevel set and addlevel to reduce a weapon level to zero, but never below zero.
+	allowLevelReduction = true
+	#Allows absolute and additive XP commands through /weaponlevel.
+	allowXpCommands = true
+	#Allows /weaponlevel setxp to lower total weapon XP. This may return an item to level zero, but never below it.
+	allowXpReduction = true
+	#Maximum XP accepted by one /weaponlevel setxp or addxp command. The 500-level default allows the 680.8 million XP cap while keeping accidental values bounded.
+	# Default: 1000000000
+	# Range: 0 ~ 9223372036854775807
+	maxXp = 1000000000
+
+[chronicle]
+	#Keeps a chronicle on every weapon: its first bearer, the creatures it hunts most, and notable moments such as its first kill, first boss kill and the day it became a Relic or Legacy. Foe mastery needs the chronicle to count kills.
+	enabled = true
+	#Lets players give a Relic or Legacy item a permanent name with /leveling title. Once named, only operators can rename it.
+	titlesEnabled = true
+
+	[chronicle.foeMastery]
+		#Weapons earn mastery tiers against a creature type after defeating it many times. Each tier adds a damage bonus against that type only. Never applies against players.
+		enabled = true
+		#Kills of one creature type needed for mastery tier I.
+		# Default: 100
+		# Range: 1 ~ 10000000
+		tierOneKills = 100
+		#Kills of one creature type needed for mastery tier II. Values not above tier I are ignored.
+		# Default: 500
+		# Range: 1 ~ 10000000
+		tierTwoKills = 500
+		#Kills of one creature type needed for mastery tier III. Values not above tier II are ignored.
+		# Default: 2000
+		# Range: 1 ~ 10000000
+		tierThreeKills = 2000
+		#Extra damage per mastery tier against the mastered creature type, applied after the level multiplier. 0.05 means +5% per tier.
+		# Default: 0.05
+		# Range: 0.0 ~ 1.0
+		damageBonusPerTier = 0.05
+
+	[chronicle.armorMastery]
+		#Armor earns mastery tiers against a creature type after enduring many of its hits. Each tier of each worn piece reduces damage from that type only. Never applies against players.
+		enabled = true
+		#Hits from one creature type an armor piece must endure for mastery tier I.
+		# Default: 200
+		# Range: 1 ~ 10000000
+		tierOneHits = 200
+		#Hits needed for armor mastery tier II. Values not above tier I are ignored.
+		# Default: 1000
+		# Range: 1 ~ 10000000
+		tierTwoHits = 1000
+		#Hits needed for armor mastery tier III. Values not above tier II are ignored.
+		# Default: 4000
+		# Range: 1 ~ 10000000
+		tierThreeHits = 4000
+		#Damage reduction per mastery tier of each worn piece against the mastered type. 0.01 means a full set at tier III takes 12% less damage from it. The total never exceeds 50%.
+		# Default: 0.01
+		# Range: 0.0 ~ 0.125
+		damageReductionPerTier = 0.01
+
+[soulbound]
+	#Identity from which items are soulbound and stay with their owner through death: legacy, relic or off. Has no effect while keepInventory is on.
+	tier = "legacy"
+
+[effects]
+	#Shows an amber particle burst and a chime where a creature falls to a Legacy weapon.
+	legacyKillEffect = true
+
+[streak]
+	#Rapid consecutive kills with the same weapon build a streak that raises the kill XP of each following kill.
+	enabled = true
+	#Longest pause between two kills that keeps a streak alive.
+	# Default: 6
+	# Range: 1 ~ 60
+	windowSeconds = 6
+	#Extra kill XP added by every streak kill after the first. 0.1 means the second kill gives +10%, the third +20%.
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	xpBonusPerKill = 0.1
+	#Cap on the total streak XP bonus. 0.5 means a streak never gives more than +50% XP. xp.maxXpPerAttack still applies.
+	# Default: 0.5
+	# Range: 0.0 ~ 5.0
+	maxXpBonus = 0.5

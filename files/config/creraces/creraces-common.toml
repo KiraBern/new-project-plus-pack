@@ -1,0 +1,47 @@
+[General]
+	#Allow selecting the Human? (True)
+	AllowHuman = true
+	#Enable CreRaces popups? (False)
+	Popups = false
+	#Enable Race Overlays? (True)
+	RaceOverlays = true
+	#Enable Coin drops? (True)
+	CoinDrop = true
+	#Allow players to transfer Coins to eachother? (True)
+	CoinTransfer = true
+	#Disable damage without a source? (False)
+	DamageBlocker = false
+	#Enable Fairy & Pixie flight in rain? (True)
+	SagWings = true
+	#Enable Fairy custom wings color? (False)
+	CustomWingsColor = false
+	#Enable correctly tagged mobs to be friendly to some races? (True)
+	RaceFriendly = true
+	#Enable the Gender (M/F) selection system? (True)
+	GenderSystem = true
+	#Force specific lore related addons onto players? (True)
+	LoreAddons = true
+	#Enable the race addons / attachments system? (True)
+	RaceAddons = true
+
+[Settings]
+	#Force players to select a race? (False)
+	ForceSelect = false
+	#Enable Experimental mode? (False)
+	Experimental = false
+	#Enable the racedebug command? (True)
+	RaceDebug = true
+	#Ability Haste cap (40.0)
+	AHCap = 40.0
+	#How the Runic Ritual react to a player using it. (0: Disabled / 1: Makes the player Human / 2: Resets the players race)
+	RitualMode = 2.0
+	#This is the Value of one Skillpoint. (1.0)
+	SkillpointValue = 1.0
+
+[Compatibility]
+	#Enable Vampirism & Werewolves compatibility? (False)
+	Vampirism = false
+	#Enable Cold Sweat compatibility? (False)
+	ColdSweat = false
+	#Enable Mermod mod compatibility? (True)
+	Mermod = false

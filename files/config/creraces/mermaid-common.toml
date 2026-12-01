@@ -1,0 +1,39 @@
+[Mermaid]
+	#Allow the Mermaid? (True)
+	MermaidAllow = true
+	#Mermaid Passive cooldown (50.0)
+	MermaidPassive = 50.0
+	#Mermaid A1 cooldown (120.0)
+	MermaidA1 = 120.0
+	#Mermaid A2 cooldown (600.0)
+	MermaidA2 = 600.0
+	#Mermaid A3 cooldown (0.0)
+	MermaidA3 = 0.0
+	#Mermaid A4 cooldown (0.0)
+	MermaidA4 = 0.0
+	#Mermaid HP Modifier (0.0)
+	MermaidHP = 0.0
+	#Mermaid Height Modifier (0.0)
+	MermaidHeight = 0.0
+	#Mermaid Width Modifier (0.0)
+	MermaidWidth = 0.0
+
+	[Hidden.Axolotl]
+		#Allow the Axolotl? (True)
+		AxolotlAllow = true
+		#Axolotl Passive cooldown (100.0)
+		AxolotlPassive = 100.0
+		#Axolotl A1 cooldown (240.0)
+		AxolotlA1 = 240.0
+		#Axolotl A2 cooldown (360.0)
+		AxolotlA2 = 360.0
+		#Axolotl A3 cooldown (600.0)
+		AxolotlA3 = 600.0
+		#Axolotl A4 cooldown (1200.0)
+		AxolotlA4 = 1200.0
+		#Axolotl HP Modifier (-4.0)
+		AxolotlHP = -4.0
+		#Axolotl Height Modifier (-5.0)
+		AxolotlHeight = -0.5
+		#Axolotl Width Modifier (-5.0)
+		AxolotlWidth = -0.5

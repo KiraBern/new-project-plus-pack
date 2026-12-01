@@ -1,0 +1,2197 @@
+{
+  "configVersion": 15,
+  "helmetOpacity": 0.8,
+  "chestOpacity": 0.8,
+  "legsOpacity": 0.8,
+  "bootsOpacity": 0.8,
+  "helmetGlint": true,
+  "chestGlint": true,
+  "legsGlint": true,
+  "bootsGlint": true,
+  "enableCombatDetection": false,
+  "opacityAffectingElytra": true,
+  "elytraOpacity": 0.8,
+  "elytraInFlight": true,
+  "elytraGlint": true,
+  "opacityAffectingHatOrSkull": true,
+  "affectAccessories": false,
+  "affectHeadAccessory": true,
+  "affectChestAccessory": true,
+  "affectLegsAccessory": true,
+  "affectFeetAccessory": false,
+  "disableArmorHider": false,
+  "disableArmorHiderForOthers": false,
+  "usePlayerSettingsWhenUndeterminable": true,
+  "offHandOpacity": 0.8,
+  "exclusionItems": {
+    "items": {
+      "HEAD": {
+        "minecraft:leather_helmet": {
+          "displayName": "Leather Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_helmet": {
+          "displayName": "Chainmail Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_helmet": {
+          "displayName": "Iron Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_helmet": {
+          "displayName": "Golden Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_helmet": {
+          "displayName": "Diamond Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_helmet": {
+          "displayName": "Netherite Helmet",
+          "shouldIgnore": false
+        },
+        "minecraft:turtle_helmet": {
+          "displayName": "Turtle Helmet",
+          "shouldIgnore": false
+        },
+        "create:goggles": {
+          "displayName": "Инженерные очки",
+          "shouldIgnore": false
+        },
+        "createdefensive:gold_ceremonial_helmet": {
+          "displayName": "Gold Ceremonial Helmet",
+          "shouldIgnore": false
+        }
+      },
+      "CHEST": {
+        "minecraft:leather_chestplate": {
+          "displayName": "Leather Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_chestplate": {
+          "displayName": "Chainmail Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_chestplate": {
+          "displayName": "Iron Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_chestplate": {
+          "displayName": "Golden Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_chestplate": {
+          "displayName": "Diamond Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_chestplate": {
+          "displayName": "Netherite Chestplate",
+          "shouldIgnore": false
+        },
+        "minecraft:elytra": {
+          "displayName": "Elytra",
+          "shouldIgnore": false
+        },
+        "createdefensive:gold_ceremonial_chestplate": {
+          "displayName": "Gold Ceremonial Chestplate",
+          "shouldIgnore": false
+        }
+      },
+      "LEGS": {
+        "minecraft:leather_leggings": {
+          "displayName": "Leather Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_leggings": {
+          "displayName": "Chainmail Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_leggings": {
+          "displayName": "Iron Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_leggings": {
+          "displayName": "Golden Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_leggings": {
+          "displayName": "Diamond Leggings",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_leggings": {
+          "displayName": "Netherite Leggings",
+          "shouldIgnore": false
+        },
+        "createdefensive:gold_ceremonial_leggings": {
+          "displayName": "Gold Ceremonial Leggings",
+          "shouldIgnore": false
+        }
+      },
+      "FEET": {
+        "minecraft:leather_boots": {
+          "displayName": "Leather Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_boots": {
+          "displayName": "Chainmail Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_boots": {
+          "displayName": "Iron Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_boots": {
+          "displayName": "Golden Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_boots": {
+          "displayName": "Diamond Boots",
+          "shouldIgnore": false
+        },
+        "minecraft:netherite_boots": {
+          "displayName": "Netherite Boots",
+          "shouldIgnore": false
+        },
+        "createdefensive:gold_ceremonial_boots": {
+          "displayName": "Gold Ceremonial Boots",
+          "shouldIgnore": false
+        }
+      },
+      "OFFHAND": {
+        "minecraft:shield": {
+          "displayName": "Shield",
+          "shouldIgnore": false
+        },
+        "minecraft:torch": {
+          "displayName": "Факел",
+          "shouldIgnore": false
+        },
+        "minecraft:cobblestone": {
+          "displayName": "Булыжник",
+          "shouldIgnore": false
+        }
+      },
+      "MAINHAND": {
+        "create:blaze_burner": {
+          "displayName": "Горелка всполоха",
+          "shouldIgnore": false
+        },
+        "create:mechanical_pump": {
+          "displayName": "Механическая помпа",
+          "shouldIgnore": false
+        },
+        "create:fluid_pipe": {
+          "displayName": "Жидкостная труба",
+          "shouldIgnore": false
+        },
+        "create:creative_fluid_tank": {
+          "displayName": "Творческий жидкостный бак",
+          "shouldIgnore": false
+        },
+        "minecraft:lava_bucket": {
+          "displayName": "Ведро лавы",
+          "shouldIgnore": false
+        },
+        "createdieselgenerators:bulk_fermenter": {
+          "displayName": "Объемный ферментер",
+          "shouldIgnore": false
+        },
+        "create:creative_motor": {
+          "displayName": "Творческий двигатель",
+          "shouldIgnore": false
+        },
+        "createcasing:dark_oak_cogwheel": {
+          "displayName": "Шестерня из тёмного дуба",
+          "shouldIgnore": false
+        },
+        "minecraft:cobblestone": {
+          "displayName": "Булыжник",
+          "shouldIgnore": false
+        },
+        "create:andesite_funnel": {
+          "displayName": "Андезитовый шлюз",
+          "shouldIgnore": false
+        },
+        "minecraft:grass_block": {
+          "displayName": "Дёрн",
+          "shouldIgnore": false
+        },
+        "create:brass_funnel": {
+          "displayName": "Латунный шлюз",
+          "shouldIgnore": false
+        },
+        "create:wrench": {
+          "displayName": "Гаечный ключ",
+          "shouldIgnore": false
+        },
+        "create:fluid_tank": {
+          "displayName": "Жидкостный бак",
+          "shouldIgnore": false
+        },
+        "create:vertical_gearbox": {
+          "displayName": "Вертикальная угловая передача",
+          "shouldIgnore": false
+        },
+        "create:blaze_cake": {
+          "displayName": "Торт всполоха",
+          "shouldIgnore": false
+        },
+        "minecraft:coal": {
+          "displayName": "Уголь",
+          "shouldIgnore": false
+        },
+        "createdefensive:tuff_shard": {
+          "displayName": "Tuff Shard",
+          "shouldIgnore": false
+        },
+        "minecraft:tuff": {
+          "displayName": "Туф",
+          "shouldIgnore": false
+        },
+        "better_weaponry:copper_pickaxe": {
+          "displayName": "Copper Pickaxe",
+          "shouldIgnore": false
+        },
+        "minecraft:tuff_bricks": {
+          "displayName": "Туфовые кирпичи",
+          "shouldIgnore": false
+        },
+        "rogues:iron_double_axe": {
+          "displayName": "Железный лабрис",
+          "shouldIgnore": false
+        },
+        "minecraft:bone": {
+          "displayName": "Кость",
+          "shouldIgnore": false
+        },
+        "minecraft:arrow": {
+          "displayName": "Стрела",
+          "shouldIgnore": false
+        },
+        "minecraft:string": {
+          "displayName": "Нить",
+          "shouldIgnore": false
+        },
+        "minecraft:baked_potato": {
+          "displayName": "Печёный картофель",
+          "shouldIgnore": false
+        },
+        "minecraft:lead": {
+          "displayName": "Поводок",
+          "shouldIgnore": false
+        },
+        "minecraft:fishing_rod": {
+          "displayName": "Удочка",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_ingot": {
+          "displayName": "Железный слиток",
+          "shouldIgnore": false
+        },
+        "minecraft:dirt": {
+          "displayName": "Земля",
+          "shouldIgnore": false
+        },
+        "create:weighted_ejector": {
+          "displayName": "Весовая катапульта",
+          "shouldIgnore": false
+        },
+        "create:item_vault": {
+          "displayName": "Хранилище предметов",
+          "shouldIgnore": false
+        },
+        "minecraft:brown_mushroom": {
+          "displayName": "Коричневый гриб",
+          "shouldIgnore": false
+        },
+        "create:iron_sheet": {
+          "displayName": "Железный лист",
+          "shouldIgnore": false
+        },
+        "create:andesite_alloy": {
+          "displayName": "Андезитовый сплав",
+          "shouldIgnore": false
+        },
+        "create:andesite_casing": {
+          "displayName": "Андезитовый корпус",
+          "shouldIgnore": false
+        },
+        "create:mechanical_saw": {
+          "displayName": "Механическая пила",
+          "shouldIgnore": false
+        },
+        "create:portable_storage_interface": {
+          "displayName": "Портативный складской интерфейс",
+          "shouldIgnore": false
+        },
+        "minecraft:dark_oak_planks": {
+          "displayName": "Доски из тёмного дуба",
+          "shouldIgnore": false
+        },
+        "minecraft:stick": {
+          "displayName": "Палка",
+          "shouldIgnore": false
+        },
+        "minecraft:lever": {
+          "displayName": "Рычаг",
+          "shouldIgnore": false
+        },
+        "minecraft:dark_oak_slab": {
+          "displayName": "Плита из тёмного дуба",
+          "shouldIgnore": false
+        },
+        "sophisticatedstorage:limited_barrel_3": {
+          "displayName": "Ограниченная бочка из тёмного дуба III",
+          "shouldIgnore": false
+        },
+        "minecraft:dark_oak_sapling": {
+          "displayName": "Саженец тёмного дуба",
+          "shouldIgnore": false
+        },
+        "minecraft:dark_oak_log": {
+          "displayName": "Бревно тёмного дуба",
+          "shouldIgnore": false
+        },
+        "create:water_wheel": {
+          "displayName": "Водяное колесо",
+          "shouldIgnore": false
+        },
+        "minecraft:water_bucket": {
+          "displayName": "Ведро воды",
+          "shouldIgnore": false
+        },
+        "minecraft:bucket": {
+          "displayName": "Ведро",
+          "shouldIgnore": false
+        },
+        "create:super_glue": {
+          "displayName": "Суперклей",
+          "shouldIgnore": false
+        },
+        "create:mechanical_bearing": {
+          "displayName": "Механический вращатель",
+          "shouldIgnore": false
+        },
+        "minecraft:bone_meal": {
+          "displayName": "Костная мука",
+          "shouldIgnore": false
+        },
+        "farmersdelight:tomato": {
+          "displayName": "Томат",
+          "shouldIgnore": false
+        },
+        "farmersdelight:tomato_seeds": {
+          "displayName": "Семена томатов",
+          "shouldIgnore": false
+        },
+        "minecraft:cooked_chicken": {
+          "displayName": "Жареная курица",
+          "shouldIgnore": false
+        },
+        "minecraft:apple": {
+          "displayName": "Яблоко",
+          "shouldIgnore": false
+        },
+        "minecraft:beetroot_soup": {
+          "displayName": "Свекольный суп",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_shovel": {
+          "displayName": "Железная лопата",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_pickaxe": {
+          "displayName": "Железная кирка",
+          "shouldIgnore": false
+        },
+        "create:crushing_wheel": {
+          "displayName": "Дробильное колесо",
+          "shouldIgnore": false
+        },
+        "minecraft:bowl": {
+          "displayName": "Миска",
+          "shouldIgnore": false
+        },
+        "create:cardboard_package_12x10": {
+          "displayName": "Картонная коробка",
+          "shouldIgnore": false
+        },
+        "minecraft:emerald": {
+          "displayName": "Изумруд",
+          "shouldIgnore": false
+        },
+        "minecraft:lime_dye": {
+          "displayName": "Лаймовый краситель",
+          "shouldIgnore": false
+        },
+        "create:mechanical_harvester": {
+          "displayName": "Механический комбайн",
+          "shouldIgnore": false
+        },
+        "minecraft:cooked_beef": {
+          "displayName": "Стейк",
+          "shouldIgnore": false
+        },
+        "minecraft:bread": {
+          "displayName": "Хлеб",
+          "shouldIgnore": false
+        },
+        "create:mechanical_drill": {
+          "displayName": "Механический бур",
+          "shouldIgnore": false
+        },
+        "sophisticatedstorage:barrel": {
+          "displayName": "Бочка из берёзы",
+          "shouldIgnore": false
+        },
+        "minecraft:wheat_seeds": {
+          "displayName": "Семена пшеницы",
+          "shouldIgnore": false
+        },
+        "minecraft:dandelion": {
+          "displayName": "Одуванчик",
+          "shouldIgnore": false
+        },
+        "minecraft:cooked_mutton": {
+          "displayName": "Жареная баранина",
+          "shouldIgnore": false
+        },
+        "minecraft:cooked_rabbit": {
+          "displayName": "Жареная крольчатина",
+          "shouldIgnore": false
+        },
+        "create_winery:red_grapes": {
+          "displayName": "Красный виноград",
+          "shouldIgnore": false
+        },
+        "aura:skills_book": {
+          "displayName": "Skills and Abilities Book",
+          "shouldIgnore": false
+        },
+        "sophisticatedstorage:limited_barrel_1": {
+          "displayName": "Ограниченная бочка из берёзы I",
+          "shouldIgnore": false
+        },
+        "create:cardboard_package_10x8": {
+          "displayName": "Картонная коробка",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_hoe": {
+          "displayName": "Алмазная мотыга",
+          "shouldIgnore": false
+        },
+        "minecraft:egg": {
+          "displayName": "Яйцо",
+          "shouldIgnore": false
+        },
+        "create:cardboard_package_10x12": {
+          "displayName": "Картонная коробка",
+          "shouldIgnore": false
+        },
+        "supplementaries:quiver": {
+          "displayName": "Колчан",
+          "shouldIgnore": false
+        },
+        "minecraft:spectral_arrow": {
+          "displayName": "Спектральная стрела",
+          "shouldIgnore": false
+        },
+        "minecraft:tipped_arrow": {
+          "displayName": "Стрела ветрового заряда",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_sapling": {
+          "displayName": "Саженец дуба",
+          "shouldIgnore": false
+        },
+        "wizards:staff_wizard": {
+          "displayName": "Посох чародея",
+          "shouldIgnore": false
+        },
+        "createdefensive:rusty_chestplate": {
+          "displayName": "Rusty Chestplate",
+          "shouldIgnore": false
+        },
+        "create:basin": {
+          "displayName": "Чаша",
+          "shouldIgnore": false
+        },
+        "create:mechanical_press": {
+          "displayName": "Механический пресс",
+          "shouldIgnore": false
+        },
+        "create_connected:fan_splashing_catalyst": {
+          "displayName": "Катализатор массовой промывки",
+          "shouldIgnore": false
+        },
+        "create:shaft": {
+          "displayName": "Вал",
+          "shouldIgnore": false
+        },
+        "create:belt_connector": {
+          "displayName": "Механический ремень",
+          "shouldIgnore": false
+        },
+        "create:smart_chute": {
+          "displayName": "Умный жёлоб",
+          "shouldIgnore": false
+        },
+        "create:cardboard_package_12x12": {
+          "displayName": "Картонная коробка",
+          "shouldIgnore": false
+        },
+        "create:electron_tube": {
+          "displayName": "Электронная лампа",
+          "shouldIgnore": false
+        },
+        "create:brass_ingot": {
+          "displayName": "Латунный слиток",
+          "shouldIgnore": false
+        },
+        "create:depot": {
+          "displayName": "Депо",
+          "shouldIgnore": false
+        },
+        "create:encased_fan": {
+          "displayName": "Вентилятор в корпусе",
+          "shouldIgnore": false
+        },
+        "minecraft:diorite": {
+          "displayName": "Диорит",
+          "shouldIgnore": false
+        },
+        "create:cogwheel": {
+          "displayName": "Шестерня",
+          "shouldIgnore": false
+        },
+        "createpropulsion:stirling_engine": {
+          "displayName": "Двигатель Стирлинга",
+          "shouldIgnore": false
+        },
+        "createpropulsion:solid_burner": {
+          "displayName": "Твердотопливная горелка",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_nugget": {
+          "displayName": "Кусочек железа",
+          "shouldIgnore": false
+        },
+        "create:encased_chain_drive": {
+          "displayName": "Цепной привод в корпусе",
+          "shouldIgnore": false
+        },
+        "create:gearbox": {
+          "displayName": "Угловая передача",
+          "shouldIgnore": false
+        },
+        "minecraft:raw_gold": {
+          "displayName": "Рудное золото",
+          "shouldIgnore": false
+        },
+        "minecraft:raw_iron": {
+          "displayName": "Рудное железо",
+          "shouldIgnore": false
+        },
+        "farmersdelight:onion": {
+          "displayName": "Лук",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:backpack": {
+          "displayName": "Рюкзак",
+          "shouldIgnore": false
+        },
+        "minecraft:rotten_flesh": {
+          "displayName": "Гнилая плоть",
+          "shouldIgnore": false
+        },
+        "minecraft:nautilus_shell": {
+          "displayName": "Раковина наутилуса",
+          "shouldIgnore": false
+        },
+        "paladins:holy_wand": {
+          "displayName": "Святой жезл",
+          "shouldIgnore": false
+        },
+        "minecraft:conduit": {
+          "displayName": "Морской источник",
+          "shouldIgnore": false
+        },
+        "minecraft:granite": {
+          "displayName": "Гранит",
+          "shouldIgnore": false
+        },
+        "minecraft:raw_copper": {
+          "displayName": "Рудная медь",
+          "shouldIgnore": false
+        },
+        "create:brass_block": {
+          "displayName": "Латунный блок",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_bars": {
+          "displayName": "Железные прутья",
+          "shouldIgnore": false
+        },
+        "hostile_skies:captains_orders": {
+          "displayName": "Captain\u0027s Orders",
+          "shouldIgnore": false
+        },
+        "wizards:wizard_robe_feet": {
+          "displayName": "Ботинки чародея",
+          "shouldIgnore": false
+        },
+        "supplementaries:flax_seeds": {
+          "displayName": "Семена льна",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:iron_backpack": {
+          "displayName": "Железный рюкзак",
+          "shouldIgnore": false
+        },
+        "minecraft:gold_ingot": {
+          "displayName": "Золотой слиток",
+          "shouldIgnore": false
+        },
+        "createdefensive:raw_aluminum": {
+          "displayName": "Raw Aluminum",
+          "shouldIgnore": false
+        },
+        "minecraft:white_dye": {
+          "displayName": "Белый краситель",
+          "shouldIgnore": false
+        },
+        "iceandfire:raw_silver": {
+          "displayName": "Raw Silver",
+          "shouldIgnore": false
+        },
+        "minecraft:leather_helmet": {
+          "displayName": "Кожаный шлем",
+          "shouldIgnore": false
+        },
+        "archers:iron_spear": {
+          "displayName": "Железное копьё",
+          "shouldIgnore": false
+        },
+        "minecraft:lilac": {
+          "displayName": "Сирень",
+          "shouldIgnore": false
+        },
+        "minecraft:mossy_cobblestone": {
+          "displayName": "Замшелый булыжник",
+          "shouldIgnore": false
+        },
+        "minecraft:melon_seeds": {
+          "displayName": "Семена арбуза",
+          "shouldIgnore": false
+        },
+        "computercraft:turtle_advanced": {
+          "displayName": "Продвинутая Добывающая Чанковая черепашка",
+          "shouldIgnore": false
+        },
+        "minecraft:torch": {
+          "displayName": "Факел",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_axe": {
+          "displayName": "Каменный топор",
+          "shouldIgnore": false
+        },
+        "minecraft:pumpkin_pie": {
+          "displayName": "Тыквенный пирог",
+          "shouldIgnore": false
+        },
+        "minecraft:rabbit_stew": {
+          "displayName": "Тушёный кролик",
+          "shouldIgnore": false
+        },
+        "minecraft:gunpowder": {
+          "displayName": "Порох",
+          "shouldIgnore": false
+        },
+        "minecraft:golden_apple": {
+          "displayName": "Золотое яблоко",
+          "shouldIgnore": false
+        },
+        "minecraft:soul_sand": {
+          "displayName": "Песок душ",
+          "shouldIgnore": false
+        },
+        "minecraft:ink_sac": {
+          "displayName": "Чернильный мешок",
+          "shouldIgnore": false
+        },
+        "create:scoria": {
+          "displayName": "Пепел",
+          "shouldIgnore": false
+        },
+        "minecraft:crafting_table": {
+          "displayName": "Верстак",
+          "shouldIgnore": false
+        },
+        "minecraft:andesite": {
+          "displayName": "Андезит",
+          "shouldIgnore": false
+        },
+        "create:scorchia": {
+          "displayName": "Тёмный пепел",
+          "shouldIgnore": false
+        },
+        "create:item_hatch": {
+          "displayName": "Складской люк",
+          "shouldIgnore": false
+        },
+        "minecraft:chicken": {
+          "displayName": "Сырая курица",
+          "shouldIgnore": false
+        },
+        "minecraft:white_wool": {
+          "displayName": "Белая шерсть",
+          "shouldIgnore": false
+        },
+        "minecraft:mutton": {
+          "displayName": "Сырая баранина",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_log": {
+          "displayName": "Берёзовое бревно",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_planks": {
+          "displayName": "Берёзовые доски",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_slab": {
+          "displayName": "Берёзовая плита",
+          "shouldIgnore": false
+        },
+        "create:white_seat": {
+          "displayName": "Белое сиденье",
+          "shouldIgnore": false
+        },
+        "minecraft:dried_kelp": {
+          "displayName": "Сушёная ламинария",
+          "shouldIgnore": false
+        },
+        "create_connected:empty_fan_catalyst": {
+          "displayName": "Пустой вентиляторный катализатор",
+          "shouldIgnore": false
+        },
+        "dynamic_difficulty:elixir_of_nurturing": {
+          "displayName": "Elixir of Nurturing",
+          "shouldIgnore": false
+        },
+        "minecraft:copper_ingot": {
+          "displayName": "Медный слиток",
+          "shouldIgnore": false
+        },
+        "better_weaponry:copper_axe": {
+          "displayName": "Copper Axe",
+          "shouldIgnore": false
+        },
+        "createcasing:andesite_configurable_gearbox": {
+          "displayName": "Андезитовая настраиваемая угловая передача",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_sapling": {
+          "displayName": "Саженец берёзы",
+          "shouldIgnore": false
+        },
+        "createdefensive:scorchia_shard": {
+          "displayName": "Scorchia Shard",
+          "shouldIgnore": false
+        },
+        "create:factory_gauge": {
+          "displayName": "Фабричный контроллер",
+          "shouldIgnore": false
+        },
+        "create:stock_link": {
+          "displayName": "Складской передатчик",
+          "shouldIgnore": false
+        },
+        "create:chute": {
+          "displayName": "Жёлоб",
+          "shouldIgnore": false
+        },
+        "minecraft:flint_and_steel": {
+          "displayName": "Огниво",
+          "shouldIgnore": false
+        },
+        "minecraft:stone": {
+          "displayName": "Камень",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_trapdoor": {
+          "displayName": "Дубовый люк",
+          "shouldIgnore": false
+        },
+        "create_connected:inverted_gearshift": {
+          "displayName": "Инвертированная реверсивная передача",
+          "shouldIgnore": false
+        },
+        "create_connected:item_silo": {
+          "displayName": "Силос предметов",
+          "shouldIgnore": false
+        },
+        "minecraft:piston": {
+          "displayName": "Поршень",
+          "shouldIgnore": false
+        },
+        "sophisticatedstorage:upgrade_base": {
+          "displayName": "Основа улучшения",
+          "shouldIgnore": false
+        },
+        "create_connected:crank_wheel": {
+          "displayName": "Рукоятка на шестерне",
+          "shouldIgnore": false
+        },
+        "minecraft:player_head": {
+          "displayName": "Голова ",
+          "shouldIgnore": false
+        },
+        "minecraft:suspicious_stew": {
+          "displayName": "Загадочное рагу",
+          "shouldIgnore": false
+        },
+        "minecraft:flower_pot": {
+          "displayName": "Цветочный горшок",
+          "shouldIgnore": false
+        },
+        "minecraft:dark_oak_stairs": {
+          "displayName": "Ступеньки из тёмного дуба",
+          "shouldIgnore": false
+        },
+        "minecraft:redstone": {
+          "displayName": "Редстоуновая пыль",
+          "shouldIgnore": false
+        },
+        "dynamic_difficulty:potion_of_growth": {
+          "displayName": "Potion of Growth",
+          "shouldIgnore": false
+        },
+        "sophisticatedstorage:gold_barrel": {
+          "displayName": "Золотая бочка из берёзы",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond": {
+          "displayName": "Алмаз",
+          "shouldIgnore": false
+        },
+        "jewelry:emerald_necklace": {
+          "displayName": "Изумрудное ожерелье",
+          "shouldIgnore": false
+        },
+        "minecraft:enchanted_book": {
+          "displayName": "Чародейская книга",
+          "shouldIgnore": false
+        },
+        "computercraft:wired_modem": {
+          "displayName": "Проводной модем",
+          "shouldIgnore": false
+        },
+        "computercraft:cable": {
+          "displayName": "Сетевой кабель",
+          "shouldIgnore": false
+        },
+        "create_connected:brass_chute": {
+          "displayName": "Латунный жёлоб",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_stairs": {
+          "displayName": "Дубовые ступеньки",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_stairs": {
+          "displayName": "Берёзовые ступеньки",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_trapdoor": {
+          "displayName": "Берёзовый люк",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_leaves": {
+          "displayName": "Берёзовые листья",
+          "shouldIgnore": false
+        },
+        "minecraft:gravel": {
+          "displayName": "Гравий",
+          "shouldIgnore": false
+        },
+        "create:millstone": {
+          "displayName": "Жёрнов",
+          "shouldIgnore": false
+        },
+        "create_connected:vertical_parallel_gearbox": {
+          "displayName": "Вертикальная параллельная угловая передача",
+          "shouldIgnore": false
+        },
+        "minecraft:clay_ball": {
+          "displayName": "Комок глины",
+          "shouldIgnore": false
+        },
+        "create:filter": {
+          "displayName": "Фильтр предметов",
+          "shouldIgnore": false
+        },
+        "minecraft:sand": {
+          "displayName": "Песок",
+          "shouldIgnore": false
+        },
+        "create:mechanical_mixer": {
+          "displayName": "Механический смешиватель",
+          "shouldIgnore": false
+        },
+        "minecraft:white_concrete_powder": {
+          "displayName": "Белый сухой бетон",
+          "shouldIgnore": false
+        },
+        "minecraft:white_concrete": {
+          "displayName": "Белый бетон",
+          "shouldIgnore": false
+        },
+        "createdieselgenerators:white_cement_bucket": {
+          "displayName": "Ведро с белым бетоном",
+          "shouldIgnore": false
+        },
+        "minecraft:black_concrete_powder": {
+          "displayName": "Чёрный сухой бетон",
+          "shouldIgnore": false
+        },
+        "minecraft:black_concrete": {
+          "displayName": "Чёрный бетон",
+          "shouldIgnore": false
+        },
+        "create_new_age:magnetite_block": {
+          "displayName": "Магнетитовый железняк",
+          "shouldIgnore": false
+        },
+        "create:gantry_shaft": {
+          "displayName": "Вал линейного привода",
+          "shouldIgnore": false
+        },
+        "create:gantry_carriage": {
+          "displayName": "Каретка линейного привода",
+          "shouldIgnore": false
+        },
+        "simulated:white_portable_engine": {
+          "displayName": "Белый портативный двигатель",
+          "shouldIgnore": false
+        },
+        "createdefensive:raw_lead": {
+          "displayName": "Raw Lead",
+          "shouldIgnore": false
+        },
+        "minecraft:diamond_pickaxe": {
+          "displayName": "Алмазная кирка",
+          "shouldIgnore": false
+        },
+        "createdefensive:raw_uranium": {
+          "displayName": "Raw Uranium",
+          "shouldIgnore": false
+        },
+        "minecraft:black_dye": {
+          "displayName": "Чёрный краситель",
+          "shouldIgnore": false
+        },
+        "createdefensive:raw_silver": {
+          "displayName": "Raw Silver",
+          "shouldIgnore": false
+        },
+        "minecraft:cobbled_deepslate": {
+          "displayName": "Колотый глубинный сланец",
+          "shouldIgnore": false
+        },
+        "minecraft:cooked_porkchop": {
+          "displayName": "Жареная свинина",
+          "shouldIgnore": false
+        },
+        "minecraft:deepslate": {
+          "displayName": "Глубинный сланец",
+          "shouldIgnore": false
+        },
+        "supplementaries:deepslate_lamp": {
+          "displayName": "Глубинносланцевая лампа",
+          "shouldIgnore": false
+        },
+        "minecraft:lapis_lazuli": {
+          "displayName": "Лазурит",
+          "shouldIgnore": false
+        },
+        "minecraft:flint": {
+          "displayName": "Кремень",
+          "shouldIgnore": false
+        },
+        "minecraft:soul_torch": {
+          "displayName": "Факел душ",
+          "shouldIgnore": false
+        },
+        "minecraft:blackstone": {
+          "displayName": "Чернит",
+          "shouldIgnore": false
+        },
+        "supplementaries:blackstone_lamp": {
+          "displayName": "Чернитная лампа",
+          "shouldIgnore": false
+        },
+        "create:andesite_table_cloth": {
+          "displayName": "Андезитовая столешница",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_catwalk": {
+          "displayName": "Мостик из промышленного железа",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_catwalk_railing": {
+          "displayName": "Перила из промышленного железа",
+          "shouldIgnore": false
+        },
+        "create:stockpile_switch": {
+          "displayName": "Пороговый переключатель",
+          "shouldIgnore": false
+        },
+        "createdeco:black_shipping_container": {
+          "displayName": "Чёрный грузовой контейнер",
+          "shouldIgnore": false
+        },
+        "createdeco:industrial_iron_catwalk_stairs": {
+          "displayName": "Решётчатая лестница из промышленного железа",
+          "shouldIgnore": false
+        },
+        "create:redstone_link": {
+          "displayName": "Редстоуновый передатчик сигнала",
+          "shouldIgnore": false
+        },
+        "minecraft:calcite": {
+          "displayName": "Кальцит",
+          "shouldIgnore": false
+        },
+        "dndecor:blackstone_crushing_wheel": {
+          "displayName": "Чернитное дробильное колесо",
+          "shouldIgnore": false
+        },
+        "create:brass_tunnel": {
+          "displayName": "Латунный туннель",
+          "shouldIgnore": false
+        },
+        "createdefensive:calcite_shard": {
+          "displayName": "Calcite Shard",
+          "shouldIgnore": false
+        },
+        "create:mechanical_arm": {
+          "displayName": "Механическая рука",
+          "shouldIgnore": false
+        },
+        "create_connected:parallel_gearbox": {
+          "displayName": "Параллельная угловая передача",
+          "shouldIgnore": false
+        },
+        "create:incomplete_precision_mechanism": {
+          "displayName": "Незаконченный механизм точности",
+          "shouldIgnore": false
+        },
+        "create:crushed_raw_gold": {
+          "displayName": "Дроблёное рудное золото",
+          "shouldIgnore": false
+        },
+        "create:large_cogwheel": {
+          "displayName": "Большая шестерня",
+          "shouldIgnore": false
+        },
+        "create:polished_rose_quartz": {
+          "displayName": "Полированный розовый кварц",
+          "shouldIgnore": false
+        },
+        "cgs:steel_ingot": {
+          "displayName": "Стальной слиток",
+          "shouldIgnore": false
+        },
+        "create:brass_casing": {
+          "displayName": "Латунный корпус",
+          "shouldIgnore": false
+        },
+        "create:precision_mechanism": {
+          "displayName": "Механизм точности",
+          "shouldIgnore": false
+        },
+        "createdefensive:incomplete_precision_machine": {
+          "displayName": "item.createdefensive.incomplete_precision_machine",
+          "shouldIgnore": false
+        },
+        "createdefensive:precision_machine": {
+          "displayName": "Precision Machine",
+          "shouldIgnore": false
+        },
+        "create:mechanical_crafter": {
+          "displayName": "Механический сборщик",
+          "shouldIgnore": false
+        },
+        "cgs:steel_sheet": {
+          "displayName": "Стальная пластина",
+          "shouldIgnore": false
+        },
+        "create:brass_sheet": {
+          "displayName": "Латунный лист",
+          "shouldIgnore": false
+        },
+        "cgs:gatling": {
+          "displayName": "Гатлинг",
+          "shouldIgnore": false
+        },
+        "create:golden_sheet": {
+          "displayName": "Золотой лист",
+          "shouldIgnore": false
+        },
+        "minecraft:furnace": {
+          "displayName": "Печь",
+          "shouldIgnore": false
+        },
+        "minecraft:smooth_stone": {
+          "displayName": "Гладкий камень",
+          "shouldIgnore": false
+        },
+        "minecraft:blast_furnace": {
+          "displayName": "Плавильная печь",
+          "shouldIgnore": false
+        },
+        "create:steam_engine": {
+          "displayName": "Паровой двигатель",
+          "shouldIgnore": false
+        },
+        "create:flywheel": {
+          "displayName": "Маховик",
+          "shouldIgnore": false
+        },
+        "cgs:gatling_drum": {
+          "displayName": "Гатлинг: Барабанный Магазин",
+          "shouldIgnore": false
+        },
+        "create:zinc_ingot": {
+          "displayName": "Цинковый слиток",
+          "shouldIgnore": false
+        },
+        "minecraft:stonecutter": {
+          "displayName": "Камнерез",
+          "shouldIgnore": false
+        },
+        "cgs:press_form_gatling": {
+          "displayName": "Пресс форма гильзы гатлинга",
+          "shouldIgnore": false
+        },
+        "cgs:shell_gatling": {
+          "displayName": "Гильза гатлинга",
+          "shouldIgnore": false
+        },
+        "cgs:round_gatling_blank": {
+          "displayName": "Холостой патрон гатлинга",
+          "shouldIgnore": false
+        },
+        "cgs:raw_lead": {
+          "displayName": "Рудный свинец",
+          "shouldIgnore": false
+        },
+        "create:experience_nugget": {
+          "displayName": "Кусочек опыта",
+          "shouldIgnore": false
+        },
+        "create:crushed_raw_lead": {
+          "displayName": "Дроблёный рудный свинец",
+          "shouldIgnore": false
+        },
+        "createdefensive:powdered_raw_lead": {
+          "displayName": "Powdered Raw Lead",
+          "shouldIgnore": false
+        },
+        "createdefensive:lead_nugget": {
+          "displayName": "Lead Nugget",
+          "shouldIgnore": false
+        },
+        "createdefensive:lead_ingot": {
+          "displayName": "Lead Ingot",
+          "shouldIgnore": false
+        },
+        "create:copper_nugget": {
+          "displayName": "Кусочек меди",
+          "shouldIgnore": false
+        },
+        "cgs:round_gatling": {
+          "displayName": "Патрон гатлинга",
+          "shouldIgnore": false
+        },
+        "minecraft:salmon": {
+          "displayName": "Сырой лосось",
+          "shouldIgnore": false
+        },
+        "iceandfire:frozen_dirt": {
+          "displayName": "Замёрзшая земля",
+          "shouldIgnore": false
+        },
+        "iceandfire:ice_dragon_heart": {
+          "displayName": "Сердце ледяного дракона",
+          "shouldIgnore": false
+        },
+        "iceandfire:dragonbone": {
+          "displayName": "Кость дракона",
+          "shouldIgnore": false
+        },
+        "iceandfire:dragon_skull_ice": {
+          "displayName": "Череп дракона",
+          "shouldIgnore": false
+        },
+        "iceandfire:ice_dragon_flesh": {
+          "displayName": "Плоть ледяного дракона",
+          "shouldIgnore": false
+        },
+        "minecraft:rabbit_hide": {
+          "displayName": "Кроличья шкурка",
+          "shouldIgnore": false
+        },
+        "minecraft:rabbit": {
+          "displayName": "Сырая крольчатина",
+          "shouldIgnore": false
+        },
+        "minecraft:beef": {
+          "displayName": "Сырая говядина",
+          "shouldIgnore": false
+        },
+        "minecraft:prismarine_shard": {
+          "displayName": "Осколок призмарина",
+          "shouldIgnore": false
+        },
+        "minecraft:prismarine_crystals": {
+          "displayName": "Кристалл призмарина",
+          "shouldIgnore": false
+        },
+        "createdefensive:sulfur": {
+          "displayName": "Sulfur",
+          "shouldIgnore": false
+        },
+        "create_aquatic_ambitions:prismarine_alloy": {
+          "displayName": "Призмариновый сплав",
+          "shouldIgnore": false
+        },
+        "createdefensive:powdered_raw_iron": {
+          "displayName": "Powdered Raw Iron",
+          "shouldIgnore": false
+        },
+        "minecraft:porkchop": {
+          "displayName": "Сырая свинина",
+          "shouldIgnore": false
+        },
+        "minecraft:lectern": {
+          "displayName": "Кафедра",
+          "shouldIgnore": false
+        },
+        "minecraft:smithing_table": {
+          "displayName": "Стол кузнеца",
+          "shouldIgnore": false
+        },
+        "create_aquatic_ambitions:prismarine_alloy_rod": {
+          "displayName": "Стержень из призмаринового сплава",
+          "shouldIgnore": false
+        },
+        "minecraft:bow": {
+          "displayName": "Лук",
+          "shouldIgnore": false
+        },
+        "minecraft:dispenser": {
+          "displayName": "Раздатчик",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_button": {
+          "displayName": "Каменная кнопка",
+          "shouldIgnore": false
+        },
+        "createcasing:copper_depot": {
+          "displayName": "Медное депо",
+          "shouldIgnore": false
+        },
+        "supplementaries:ash": {
+          "displayName": "Пепел",
+          "shouldIgnore": false
+        },
+        "minecraft:dripstone_block": {
+          "displayName": "Натёчный камень",
+          "shouldIgnore": false
+        },
+        "minecraft:clay": {
+          "displayName": "Глина",
+          "shouldIgnore": false
+        },
+        "create_new_age:thorium": {
+          "displayName": "Торий",
+          "shouldIgnore": false
+        },
+        "create:attribute_filter": {
+          "displayName": "Фильтр атрибутов",
+          "shouldIgnore": false
+        },
+        "create:display_link": {
+          "displayName": "Передатчик информации",
+          "shouldIgnore": false
+        },
+        "create:content_observer": {
+          "displayName": "Умный наблюдатель",
+          "shouldIgnore": false
+        },
+        "minecraft:redstone_lamp": {
+          "displayName": "Редстоуновая лампа",
+          "shouldIgnore": false
+        },
+        "create:clipboard": {
+          "displayName": "Список материалов",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_log": {
+          "displayName": "Дубовое бревно",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_planks": {
+          "displayName": "Дубовые доски",
+          "shouldIgnore": false
+        },
+        "create:crushed_raw_copper": {
+          "displayName": "Дроблёная рудная медь",
+          "shouldIgnore": false
+        },
+        "create:framed_glass_trapdoor": {
+          "displayName": "Обрамлённый стеклянный люк",
+          "shouldIgnore": false
+        },
+        "minecraft:chest": {
+          "displayName": "Сундук",
+          "shouldIgnore": false
+        },
+        "create:deployer": {
+          "displayName": "Автономный активатор",
+          "shouldIgnore": false
+        },
+        "minecraft:potato": {
+          "displayName": "Картофель",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_chestplate": {
+          "displayName": "Железный нагрудник",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_leggings": {
+          "displayName": "Железные поножи",
+          "shouldIgnore": false
+        },
+        "minecraft:iron_boots": {
+          "displayName": "Железные ботинки",
+          "shouldIgnore": false
+        },
+        "minecraft:end_stone": {
+          "displayName": "Эндерняк",
+          "shouldIgnore": false
+        },
+        "minecraft:ender_pearl": {
+          "displayName": "Эндер-жемчуг",
+          "shouldIgnore": false
+        },
+        "cgs:round_gatling_piercing": {
+          "displayName": "Бронебойный патрон гатлинга",
+          "shouldIgnore": false
+        },
+        "minecraft:chainmail_helmet": {
+          "displayName": "Койф",
+          "shouldIgnore": false
+        },
+        "aeronautics:end_stone_powder": {
+          "displayName": "Эндерняковый порошок",
+          "shouldIgnore": false
+        },
+        "create:zinc_nugget": {
+          "displayName": "Кусочек цинка",
+          "shouldIgnore": false
+        },
+        "aeronautics:levitite_blend_bucket": {
+          "displayName": "Ведро левититовой смеси",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_slab": {
+          "displayName": "Дубовая плита",
+          "shouldIgnore": false
+        },
+        "minecraft:stripped_birch_log": {
+          "displayName": "Обтёсанное берёзовое бревно",
+          "shouldIgnore": false
+        },
+        "minecraft:kelp": {
+          "displayName": "Ламинария",
+          "shouldIgnore": false
+        },
+        "create_connected:fan_smoking_catalyst": {
+          "displayName": "Катализатор массового копчения",
+          "shouldIgnore": false
+        },
+        "create_connected:fan_sanding_catalyst": {
+          "displayName": "Катализатор массового полирования",
+          "shouldIgnore": false
+        },
+        "create:linear_chassis": {
+          "displayName": "Линейное шасси",
+          "shouldIgnore": false
+        },
+        "createdefensive:raw_tin": {
+          "displayName": "Raw Tin",
+          "shouldIgnore": false
+        },
+        "minecraft:lightning_rod": {
+          "displayName": "Громоотвод",
+          "shouldIgnore": false
+        },
+        "minecraft:spruce_log": {
+          "displayName": "Еловое бревно",
+          "shouldIgnore": false
+        },
+        "minecraft:spruce_planks": {
+          "displayName": "Еловые доски",
+          "shouldIgnore": false
+        },
+        "minecraft:spruce_trapdoor": {
+          "displayName": "Еловый люк",
+          "shouldIgnore": false
+        },
+        "create:schematicannon": {
+          "displayName": "Строительная пушка",
+          "shouldIgnore": false
+        },
+        "create:schematic_table": {
+          "displayName": "Схематичный стол",
+          "shouldIgnore": false
+        },
+        "create:schematic": {
+          "displayName": "Схематика",
+          "shouldIgnore": false
+        },
+        "create:empty_schematic": {
+          "displayName": "Пустая схематика",
+          "shouldIgnore": false
+        },
+        "minecraft:spawner": {
+          "displayName": "Рассадник монстров",
+          "shouldIgnore": false
+        },
+        "minecraft:parrot_spawn_egg": {
+          "displayName": "Яйцо призыва попугая",
+          "shouldIgnore": false
+        },
+        "create:crushed_raw_iron": {
+          "displayName": "Дроблёное рудное железо",
+          "shouldIgnore": false
+        },
+        "create:rotation_speed_controller": {
+          "displayName": "Регулятор скорости вращения",
+          "shouldIgnore": false
+        },
+        "create:clutch": {
+          "displayName": "Сцепление",
+          "shouldIgnore": false
+        },
+        "minecraft:cauldron": {
+          "displayName": "Котёл",
+          "shouldIgnore": false
+        },
+        "sophisticatedbackpacks:gold_backpack": {
+          "displayName": "Золотой рюкзак",
+          "shouldIgnore": false
+        },
+        "create_new_age:nuclear_fuel": {
+          "displayName": "Ядерное топливо",
+          "shouldIgnore": false
+        },
+        "minecraft:barrel": {
+          "displayName": "Бочка",
+          "shouldIgnore": false
+        },
+        "createdefensive:rusty_hoe": {
+          "displayName": "Rusty Hoe",
+          "shouldIgnore": false
+        },
+        "sophisticatedstorage:limited_gold_barrel_3": {
+          "displayName": "Ограниченная золотая бочка из тёмного дуба III",
+          "shouldIgnore": false
+        },
+        "sophisticatedstorage:advanced_compacting_upgrade": {
+          "displayName": "Продвинутое улучшение «Сжатие»",
+          "shouldIgnore": false
+        },
+        "minecraft:chain": {
+          "displayName": "Цепь",
+          "shouldIgnore": false
+        },
+        "create:zinc_block": {
+          "displayName": "Цинковый блок",
+          "shouldIgnore": false
+        },
+        "createtransmission:transmission_chain": {
+          "displayName": "Трансмиссионная цепь",
+          "shouldIgnore": false
+        },
+        "createdefensive:experience_crystal": {
+          "displayName": "Experience Crystal",
+          "shouldIgnore": false
+        },
+        "create:whisk": {
+          "displayName": "Венчик",
+          "shouldIgnore": false
+        },
+        "minecraft:comparator": {
+          "displayName": "Редстоуновый компаратор",
+          "shouldIgnore": false
+        },
+        "minecraft:redstone_torch": {
+          "displayName": "Редстоуновый факел",
+          "shouldIgnore": false
+        },
+        "create:experience_block": {
+          "displayName": "Блок опыта",
+          "shouldIgnore": false
+        },
+        "create_new_age:carbon_brushes": {
+          "displayName": "Углеродный накопитель",
+          "shouldIgnore": false
+        },
+        "create_new_age:redstone_magnet": {
+          "displayName": "Редстоун-магнит",
+          "shouldIgnore": false
+        },
+        "create_new_age:generator_coil": {
+          "displayName": "Катушка динамо-машины",
+          "shouldIgnore": false
+        },
+        "create:copper_sheet": {
+          "displayName": "Медный лист",
+          "shouldIgnore": false
+        },
+        "create_new_age:copper_wire": {
+          "displayName": "Медный провод",
+          "shouldIgnore": false
+        },
+        "create_new_age:electrical_connector": {
+          "displayName": "Электрический коннектор",
+          "shouldIgnore": false
+        },
+        "create_new_age:basic_energiser": {
+          "displayName": "Обыкновенный электризатор",
+          "shouldIgnore": false
+        },
+        "minecraft:brick": {
+          "displayName": "Кирпич",
+          "shouldIgnore": false
+        },
+        "minecraft:bricks": {
+          "displayName": "Кирпичи",
+          "shouldIgnore": false
+        },
+        "create_new_age:incomplete_reactor_casing": {
+          "displayName": "Незавершённый реакторный корпус",
+          "shouldIgnore": false
+        },
+        "minecraft:terracotta": {
+          "displayName": "Терракота",
+          "shouldIgnore": false
+        },
+        "minecraft:glass": {
+          "displayName": "Стекло",
+          "shouldIgnore": false
+        },
+        "create_new_age:reactor_glass": {
+          "displayName": "Реакторное стекло",
+          "shouldIgnore": false
+        },
+        "create_new_age:reactor_casing": {
+          "displayName": "Реакторный корпус",
+          "shouldIgnore": false
+        },
+        "supplementaries:flint_block": {
+          "displayName": "Кремневый блок",
+          "shouldIgnore": false
+        },
+        "minecraft:carrot": {
+          "displayName": "Морковь",
+          "shouldIgnore": false
+        },
+        "minecraft:wooden_axe": {
+          "displayName": "Деревянный топор",
+          "shouldIgnore": false
+        },
+        "ad_astra:white_industrial_lamp": {
+          "displayName": "Белая индустриальная лампа",
+          "shouldIgnore": false
+        },
+        "dndecor:large_brass_chain": {
+          "displayName": "Большая латунная цепь",
+          "shouldIgnore": false
+        },
+        "betterend:blackstone_lantern": {
+          "displayName": "Чернитовый фонарь",
+          "shouldIgnore": false
+        },
+        "create_new_age:lamp_post": {
+          "displayName": "Lamp Post",
+          "shouldIgnore": false
+        },
+        "create_new_age:street_light": {
+          "displayName": "Street Light",
+          "shouldIgnore": false
+        },
+        "create:rose_quartz_lamp": {
+          "displayName": "Розовокварцевый фонарь",
+          "shouldIgnore": false
+        },
+        "computercraft:monitor_advanced": {
+          "displayName": "Продвинутый монитор",
+          "shouldIgnore": false
+        },
+        "create:white_postbox": {
+          "displayName": "Белый почтовый ящик",
+          "shouldIgnore": false
+        },
+        "computercraft:computer_advanced": {
+          "displayName": "Продвинутый компьютер",
+          "shouldIgnore": false
+        },
+        "twilightforest:wrought_iron_fence": {
+          "displayName": "Кованый железный забор",
+          "shouldIgnore": false
+        },
+        "createpropulsion:cable": {
+          "displayName": "Кабель",
+          "shouldIgnore": false
+        },
+        "minecraft:oak_fence": {
+          "displayName": "Дубовый забор",
+          "shouldIgnore": false
+        },
+        "supplementaries:daub_cross_brace": {
+          "displayName": "Плетёный каркас с крестовой опорой",
+          "shouldIgnore": false
+        },
+        "minecraft:birch_wood": {
+          "displayName": "Берёзовая древесина",
+          "shouldIgnore": false
+        },
+        "create:brass_table_cloth": {
+          "displayName": "Латунная столешница",
+          "shouldIgnore": false
+        },
+        "create:display_board": {
+          "displayName": "Механическое табло",
+          "shouldIgnore": false
+        },
+        "create:red_postbox": {
+          "displayName": "Красный почтовый ящик",
+          "shouldIgnore": false
+        },
+        "another_furniture:yellow_lamp": {
+          "displayName": "Жёлтая лампа",
+          "shouldIgnore": false
+        },
+        "create:cardboard_block": {
+          "displayName": "Блок картона",
+          "shouldIgnore": false
+        },
+        "minecraft:stone_brick_wall": {
+          "displayName": "Ограда из каменного кирпича",
+          "shouldIgnore": false
+        },
+        "create_new_age:basic_motor": {
+          "displayName": "Обыкновенный электромотор",
+          "shouldIgnore": false
+        },
+        "createcasing:brass_large_cogwheel": {
+          "displayName": "Латунная большая шестерня",
+          "shouldIgnore": false
+        },
+        "createcasing:brass_cogwheel": {
+          "displayName": "Латунная шестерня",
+          "shouldIgnore": false
+        },
+        "createcasing:zinc_cogwheel": {
+          "displayName": "Цинковая шестерня",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_cogwheel": {
+          "displayName": "Заполняемая шестерня",
+          "shouldIgnore": false
+        },
+        "copycats:copycat_large_cogwheel": {
+          "displayName": "Заполняемая большая шестерня",
+          "shouldIgnore": false
+        },
+        "create:nixie_tube": {
+          "displayName": "Газоразрядный индикатор",
+          "shouldIgnore": false
+        },
+        "betterend:iron_bulb_lantern_light_gray": {
+          "displayName": "Светло-серый железный луковичный фонарь",
+          "shouldIgnore": false
+        },
+        "minecraft:lantern": {
+          "displayName": "Фонарь",
+          "shouldIgnore": false
+        },
+        "minecraft:mossy_cobblestone_wall": {
+          "displayName": "Замшелая булыжная ограда",
+          "shouldIgnore": false
+        },
+        "minecraft:cobbled_deepslate_wall": {
+          "displayName": "Ограда из колотого глубинного сланца",
+          "shouldIgnore": false
+        },
+        "cccbridge:source_block": {
+          "displayName": "Блок - источник",
+          "shouldIgnore": false
+        },
+        "cccbridge:animatronic_block": {
+          "displayName": "Аниматроник",
+          "shouldIgnore": false
+        },
+        "computercraft:speaker": {
+          "displayName": "Колонка",
+          "shouldIgnore": false
+        },
+        "computercraft:disk_drive": {
+          "displayName": "Дисковод",
+          "shouldIgnore": false
+        },
+        "computercraft:disk": {
+          "displayName": "Дискета",
+          "shouldIgnore": false
+        }
+      }
+    }
+  },
+  "showSettingsInSkinCustomization": false,
+  "settingsScreenLocation": "OPTIONS_SCREEN",
+  "inCombatUseDefaultModel": false,
+  "hiddenModelBehaviour": "KEEP",
+  "showShieldWhenBlocking": false,
+  "disableArmorHiderOnInvisibility": false,
+  "individualConfigurations": {
+    "92.38.49.210": {
+      "Mr_Summoner": {
+        "configVersion": 15,
+        "helmetOpacity": 1.0,
+        "chestOpacity": 1.0,
+        "legsOpacity": 1.0,
+        "bootsOpacity": 1.0,
+        "helmetGlint": true,
+        "chestGlint": true,
+        "legsGlint": true,
+        "bootsGlint": true,
+        "enableCombatDetection": true,
+        "opacityAffectingElytra": false,
+        "elytraOpacity": 1.0,
+        "elytraInFlight": true,
+        "elytraGlint": true,
+        "opacityAffectingHatOrSkull": false,
+        "affectAccessories": false,
+        "affectHeadAccessory": true,
+        "affectChestAccessory": true,
+        "affectLegsAccessory": true,
+        "affectFeetAccessory": true,
+        "disableArmorHider": false,
+        "disableArmorHiderForOthers": false,
+        "usePlayerSettingsWhenUndeterminable": true,
+        "offHandOpacity": 1.0,
+        "exclusionItems": {
+          "items": {
+            "HEAD": {
+              "minecraft:leather_helmet": {
+                "displayName": "Leather Helmet",
+                "shouldIgnore": false
+              },
+              "minecraft:chainmail_helmet": {
+                "displayName": "Chainmail Helmet",
+                "shouldIgnore": false
+              },
+              "minecraft:iron_helmet": {
+                "displayName": "Iron Helmet",
+                "shouldIgnore": false
+              },
+              "minecraft:golden_helmet": {
+                "displayName": "Golden Helmet",
+                "shouldIgnore": false
+              },
+              "minecraft:diamond_helmet": {
+                "displayName": "Diamond Helmet",
+                "shouldIgnore": false
+              },
+              "minecraft:netherite_helmet": {
+                "displayName": "Netherite Helmet",
+                "shouldIgnore": false
+              },
+              "minecraft:turtle_helmet": {
+                "displayName": "Turtle Helmet",
+                "shouldIgnore": false
+              },
+              "create:copper_diving_helmet": {
+                "displayName": "Медный водолазный шлем",
+                "shouldIgnore": false
+              },
+              "paladins:paladin_armor_head": {
+                "displayName": "Шлем рыцаря-монаха",
+                "shouldIgnore": false
+              }
+            },
+            "CHEST": {
+              "minecraft:leather_chestplate": {
+                "displayName": "Leather Chestplate",
+                "shouldIgnore": false
+              },
+              "minecraft:chainmail_chestplate": {
+                "displayName": "Chainmail Chestplate",
+                "shouldIgnore": false
+              },
+              "minecraft:iron_chestplate": {
+                "displayName": "Iron Chestplate",
+                "shouldIgnore": false
+              },
+              "minecraft:golden_chestplate": {
+                "displayName": "Golden Chestplate",
+                "shouldIgnore": false
+              },
+              "minecraft:diamond_chestplate": {
+                "displayName": "Diamond Chestplate",
+                "shouldIgnore": false
+              },
+              "minecraft:netherite_chestplate": {
+                "displayName": "Netherite Chestplate",
+                "shouldIgnore": false
+              },
+              "minecraft:elytra": {
+                "displayName": "Elytra",
+                "shouldIgnore": false
+              }
+            },
+            "LEGS": {
+              "minecraft:leather_leggings": {
+                "displayName": "Leather Leggings",
+                "shouldIgnore": false
+              },
+              "minecraft:chainmail_leggings": {
+                "displayName": "Chainmail Leggings",
+                "shouldIgnore": false
+              },
+              "minecraft:iron_leggings": {
+                "displayName": "Iron Leggings",
+                "shouldIgnore": false
+              },
+              "minecraft:golden_leggings": {
+                "displayName": "Golden Leggings",
+                "shouldIgnore": false
+              },
+              "minecraft:diamond_leggings": {
+                "displayName": "Diamond Leggings",
+                "shouldIgnore": false
+              },
+              "minecraft:netherite_leggings": {
+                "displayName": "Netherite Leggings",
+                "shouldIgnore": false
+              },
+              "rogues:warrior_armor_legs": {
+                "displayName": "Поножи воина",
+                "shouldIgnore": false
+              }
+            },
+            "FEET": {
+              "minecraft:leather_boots": {
+                "displayName": "Leather Boots",
+                "shouldIgnore": false
+              },
+              "minecraft:chainmail_boots": {
+                "displayName": "Chainmail Boots",
+                "shouldIgnore": false
+              },
+              "minecraft:iron_boots": {
+                "displayName": "Iron Boots",
+                "shouldIgnore": false
+              },
+              "minecraft:golden_boots": {
+                "displayName": "Golden Boots",
+                "shouldIgnore": false
+              },
+              "minecraft:diamond_boots": {
+                "displayName": "Diamond Boots",
+                "shouldIgnore": false
+              },
+              "minecraft:netherite_boots": {
+                "displayName": "Netherite Boots",
+                "shouldIgnore": false
+              },
+              "create:copper_diving_boots": {
+                "displayName": "Медные водолазные ботинки",
+                "shouldIgnore": false
+              }
+            },
+            "OFFHAND": {
+              "minecraft:shield": {
+                "displayName": "Shield",
+                "shouldIgnore": false
+              },
+              "minecraft:white_wool": {
+                "displayName": "Белая шерсть",
+                "shouldIgnore": false
+              },
+              "minecraft:torch": {
+                "displayName": "Факел",
+                "shouldIgnore": false
+              }
+            },
+            "MAINHAND": {
+              "createornithopterglider:ornithopterglider_lime": {
+                "displayName": "Орнитоптер-планер лаймовый",
+                "shouldIgnore": false
+              },
+              "aura:skills_book": {
+                "displayName": "Skills and Abilities Book",
+                "shouldIgnore": false
+              },
+              "minecraft:string": {
+                "displayName": "Нить",
+                "shouldIgnore": false
+              },
+              "minecraft:stick": {
+                "displayName": "Палка",
+                "shouldIgnore": false
+              },
+              "minecraft:slime_ball": {
+                "displayName": "Сгусток слизи",
+                "shouldIgnore": false
+              },
+              "minecraft:potato": {
+                "displayName": "Картофель",
+                "shouldIgnore": false
+              },
+              "minecraft:glass_bottle": {
+                "displayName": "Бутылочка",
+                "shouldIgnore": false
+              },
+              "minecraft:wheat": {
+                "displayName": "Пшеница",
+                "shouldIgnore": false
+              },
+              "minecraft:hay_block": {
+                "displayName": "Сноп сена",
+                "shouldIgnore": false
+              },
+              "minecraft:iron_sword": {
+                "displayName": "Железный меч",
+                "shouldIgnore": false
+              },
+              "minecraft:crafting_table": {
+                "displayName": "Верстак",
+                "shouldIgnore": false
+              },
+              "minecraft:dark_oak_planks": {
+                "displayName": "Доски из тёмного дуба",
+                "shouldIgnore": false
+              },
+              "minecraft:carrot": {
+                "displayName": "Морковь",
+                "shouldIgnore": false
+              },
+              "minecraft:leather_chestplate": {
+                "displayName": "Кожаная куртка",
+                "shouldIgnore": false
+              },
+              "minecraft:chest": {
+                "displayName": "Сундук",
+                "shouldIgnore": false
+              },
+              "minecraft:snowball": {
+                "displayName": "Снежок",
+                "shouldIgnore": false
+              }
+            }
+          }
+        },
+        "showSettingsInSkinCustomization": false,
+        "settingsScreenLocation": "OPTIONS_SCREEN",
+        "inCombatUseDefaultModel": true,
+        "hiddenModelBehaviour": "KEEP",
+        "showShieldWhenBlocking": false,
+        "disableArmorHiderOnInvisibility": false,
+        "individualConfigurations": {},
+        "useGlobalOverrideForAllPlayers": false,
+        "irisDitheringScale": 16,
+        "irisDitherPhases": 16,
+        "irisDitherResCap": 2048,
+        "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
+        "playerId": "55e0cfbf-30f0-38e0-a927-164dd5a21a29",
+        "playerName": "Mr_Summoner"
+      }
+    }
+  },
+  "useGlobalOverrideForAllPlayers": false,
+  "globalPlayerOverride": {
+    "configVersion": 15,
+    "helmetOpacity": 1.0,
+    "chestOpacity": 1.0,
+    "legsOpacity": 1.0,
+    "bootsOpacity": 1.0,
+    "helmetGlint": true,
+    "chestGlint": true,
+    "legsGlint": true,
+    "bootsGlint": true,
+    "enableCombatDetection": true,
+    "opacityAffectingElytra": false,
+    "elytraOpacity": 1.0,
+    "elytraInFlight": true,
+    "elytraGlint": true,
+    "opacityAffectingHatOrSkull": false,
+    "affectAccessories": false,
+    "affectHeadAccessory": true,
+    "affectChestAccessory": true,
+    "affectLegsAccessory": true,
+    "affectFeetAccessory": false,
+    "disableArmorHider": false,
+    "disableArmorHiderForOthers": false,
+    "usePlayerSettingsWhenUndeterminable": true,
+    "offHandOpacity": 1.0,
+    "exclusionItems": {
+      "items": {
+        "HEAD": {
+          "minecraft:leather_helmet": {
+            "displayName": "Leather Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_helmet": {
+            "displayName": "Chainmail Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_helmet": {
+            "displayName": "Iron Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_helmet": {
+            "displayName": "Golden Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_helmet": {
+            "displayName": "Diamond Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_helmet": {
+            "displayName": "Netherite Helmet",
+            "shouldIgnore": false
+          },
+          "minecraft:turtle_helmet": {
+            "displayName": "Turtle Helmet",
+            "shouldIgnore": false
+          }
+        },
+        "CHEST": {
+          "minecraft:leather_chestplate": {
+            "displayName": "Leather Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_chestplate": {
+            "displayName": "Chainmail Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_chestplate": {
+            "displayName": "Iron Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_chestplate": {
+            "displayName": "Golden Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_chestplate": {
+            "displayName": "Diamond Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_chestplate": {
+            "displayName": "Netherite Chestplate",
+            "shouldIgnore": false
+          },
+          "minecraft:elytra": {
+            "displayName": "Elytra",
+            "shouldIgnore": false
+          }
+        },
+        "LEGS": {
+          "minecraft:leather_leggings": {
+            "displayName": "Leather Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_leggings": {
+            "displayName": "Chainmail Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_leggings": {
+            "displayName": "Iron Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_leggings": {
+            "displayName": "Golden Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_leggings": {
+            "displayName": "Diamond Leggings",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_leggings": {
+            "displayName": "Netherite Leggings",
+            "shouldIgnore": false
+          }
+        },
+        "FEET": {
+          "minecraft:leather_boots": {
+            "displayName": "Leather Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:chainmail_boots": {
+            "displayName": "Chainmail Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:iron_boots": {
+            "displayName": "Iron Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:golden_boots": {
+            "displayName": "Golden Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:diamond_boots": {
+            "displayName": "Diamond Boots",
+            "shouldIgnore": false
+          },
+          "minecraft:netherite_boots": {
+            "displayName": "Netherite Boots",
+            "shouldIgnore": false
+          }
+        },
+        "OFFHAND": {
+          "minecraft:shield": {
+            "displayName": "Shield",
+            "shouldIgnore": false
+          }
+        }
+      }
+    },
+    "showSettingsInSkinCustomization": false,
+    "settingsScreenLocation": "OPTIONS_SCREEN",
+    "inCombatUseDefaultModel": true,
+    "hiddenModelBehaviour": "KEEP",
+    "showShieldWhenBlocking": false,
+    "disableArmorHiderOnInvisibility": false,
+    "individualConfigurations": {},
+    "useGlobalOverrideForAllPlayers": false,
+    "irisDitheringScale": 16,
+    "irisDitherPhases": 16,
+    "irisDitherResCap": 2048,
+    "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
+    "playerId": "00000000-0000-0000-0000-000000000000",
+    "playerName": "dummy"
+  },
+  "irisDitheringScale": 16,
+  "irisDitherPhases": 16,
+  "irisDitherResCap": 2048,
+  "irisPartialTransparencyMode": "TEMPORAL_DITHERING",
+  "playerId": "1e4a9214-2612-3136-bef2-33b058c1b648",
+  "playerName": "KiraBernshtein"
+}

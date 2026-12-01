@@ -1,0 +1,126 @@
+[boss_damage]
+	#Damage dealt by El Chico Chill de Cojones
+	# Default: 30
+	# Range: 0 ~ 1000
+	chillDamage = 30
+	#Damage dealt by Medio Pana Miguel
+	# Default: 57
+	# Range: 0 ~ 1000
+	miguelDamage = 57
+	#Damage dealt by Pikachu Empresario
+	# Default: 250
+	# Range: 0 ~ 2000
+	pikachuDamage = 250
+	#Damage dealt by The Cult Lovato Boss
+	# Default: 15
+	# Range: 0 ~ 1000
+	cultLovatoDamage = 15
+	#Damage dealt by The Cult Owner Boss
+	# Default: 55
+	# Range: 0 ~ 1000
+	cultOwnerDamage = 55
+	#Damage dealt by all community bosses
+	# Default: 70
+	# Range: 0 ~ 1000
+	communityBossDamage = 70
+
+[boss_health]
+	# Default: 120.0
+	# Range: 1.0 ~ 100000.0
+	chillHealth = 120.0
+	# Default: 200.0
+	# Range: 1.0 ~ 100000.0
+	miguelHealth = 200.0
+	# Default: 500.0
+	# Range: 1.0 ~ 100000.0
+	pikachuHealth = 500.0
+	# Default: 150.0
+	# Range: 1.0 ~ 100000.0
+	cultLovatoHealth = 150.0
+	# Default: 350.0
+	# Range: 1.0 ~ 100000.0
+	cultOwnerHealth = 350.0
+	# Default: 300.0
+	# Range: 1.0 ~ 100000.0
+	communityBossHealth = 300.0
+	# Default: 666.0
+	# Range: 1.0 ~ 100000.0
+	herobrineHealth = 666.0
+
+[spawn_chances]
+	#Chance (0-1) an igloo in Cherry Grove spawns the Cult Lovato boss
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	cultLovatoIglooChance = 0.15
+	#Chance (0-1) an igloo in Swamp spawns the Cult Owner boss
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	cultOwnerIglooChance = 0.1
+	#Chance (0-1) an Illusioner spawns naturally in any Overworld biome
+	# Default: 0.02
+	# Range: 0.0 ~ 1.0
+	illusionerNaturalSpawnChance = 0.02
+	#Percent chance (0-100) for Nether structures to generate in the Overworld
+	# Default: 0.01
+	# Range: 0.0 ~ 100.0
+	netherStructureOverworldChancePercent = 0.01
+	#Chance (0-1) per chunk region for a survivor base to generate
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	survivorBaseSpawnChance = 0.005
+
+[blood_moon]
+	#Every how many in-game nights a Blood Moon occurs
+	# Default: 5
+	# Range: 1 ~ 1000
+	intervalNights = 5
+	#Stat multiplier applied to hostile mobs during Blood Moon (0.30 = +30%)
+	# Default: 0.3
+	# Range: 0.0 ~ 10.0
+	statMultiplier = 0.3
+	affectsHealth = true
+	affectsDamage = true
+	affectsSpeed = true
+	affectsArmor = true
+
+[equipment_bonuses]
+	netheriteBonusEnabled = true
+	#Amplifier level for Speed (3 = Speed IV)
+	# Default: 3
+	# Range: 0 ~ 10
+	netheriteSpeedAmplifier = 3
+	#Amplifier level for Haste (3 = Haste IV)
+	# Default: 3
+	# Range: 0 ~ 10
+	netheriteHasteAmplifier = 3
+	stonePenaltyEnabled = true
+	#Amplifier level for Slowness (3 = Slowness IV)
+	# Default: 3
+	# Range: 0 ~ 10
+	stoneSlownessAmplifier = 3
+	#Amplifier level for Health Boost (0 = Health Boost I)
+	# Default: 0
+	# Range: 0 ~ 10
+	stoneHealthBoostAmplifier = 0
+
+[rituals]
+	#Whether the Herobrine altar structure must be valid before summoning
+	ritualRequiresStructure = true
+	#Item id used to summon Herobrine on the altar (default: Cursed Diamond)
+	herobrineSummonItem = "ultimatebosses:cursed_diamond"
+	herobrineEnabled = true
+
+[commands]
+	#Permission level required for all /uboss commands
+	# Default: 4
+	# Range: 0 ~ 4
+	permissionLevel = 4
+
+[drops]
+	srNadienDrop = "minecraft:nether_star"
+	joanFoDrop = "minecraft:enchanted_golden_apple"
+	gotenDrop = "minecraft:kelp"
+	troeDrop = "minecraft:spyglass"
+	mushashiDrop = "minecraft:hay_block"
+	arrivedBogDrop = "minecraft:cactus"
+	matheuDrop = "minecraft:nautilus_shell"

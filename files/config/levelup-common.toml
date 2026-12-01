@@ -1,0 +1,43 @@
+[progression]
+	#Base XP needed at level 1.
+	# Default: 100
+	# Range: > 1
+	baseXpPerLevel = 100
+	#Linear XP scaling term applied each level.
+	# Default: 20
+	# Range: > 0
+	linearXpPerLevel = 20
+	#Exponent applied to level growth (>= 1.0 recommended).
+	# Default: 1.35
+	# Range: 1.0 ~ 5.0
+	exponent = 1.35
+	#Global multiplier applied to level XP costs. Default 0.75 lowers scaling by 25%.
+	# Default: 0.75
+	# Range: 0.01 ~ 100.0
+	levelMultiplier = 0.75
+	#Hard level cap for this framework.
+	# Default: 500
+	# Range: > 1
+	maxLevel = 500
+
+[sources]
+	#When true, hostile enemy mobs can drop LevelUP level orbs on player kills.
+	#When false, generic mob level drops are disabled.
+	mobs_drop_levels = true
+	#Base LevelUP orb value used for eligible mob drops.
+	#Actual drop amount is `base_value * max_health / 20`, rounded down with a minimum of 1.
+	# Default: 8
+	# Range: > 0
+	mob_level_drop_base_value = 8
+	#When true, only entity types in the `levelup:drops_levels` entity type tag (legacy `levelup:drop_levels` also accepted) drop LevelUP level orbs.
+	#This overrides the generic hostile mob mode.
+	#If both `mobs_drop_levels` and `only_tagged_mobs_drop_levels` are false, mobs never drop levels.
+	only_tagged_mobs_drop_levels = false
+	#Entity type IDs allowed to drop LevelUP orbs, for example `minecraft:zombie`.
+	#When non-empty, only mobs in this list can drop orbs. The blacklist always takes priority.
+	mob_level_drop_whitelist = []
+	#Entity type IDs that must never drop LevelUP orbs, for example `minecraft:creeper`.
+	#This list takes priority over the whitelist and other mob drop settings.
+	mob_level_drop_blacklist = []
+	#Show each player's LevelUP level in the multiplayer tab player list.
+	show_level_in_tab_list = true

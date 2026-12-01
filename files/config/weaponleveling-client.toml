@@ -1,0 +1,92 @@
+[tooltip]
+	expandedTooltipEnabled = true
+	holdKeyToExpand = true
+	showXpNumbers = true
+	showXpPercentage = false
+	#Renders item level and XP with a dedicated pixel panel instead of text glyph decorations.
+	customTooltipPanel = true
+	#Tooltip density: compact, standard, or detailed.
+	mode = "standard"
+	#Draws a red border and pixel cracks over broken levelable items.
+	showBrokenSlotOverlay = true
+	#Shows permanent Relic and Legacy identity in item tooltips and Jade.
+	showLegacyIdentity = true
+	#Shows a compact text progress bar under the level line.
+	showProgressBar = true
+	#Shows the expand/open key hints in eligible weapon tooltips.
+	showKeyHints = true
+	#Shows total damage and kill statistics in the expanded tooltip.
+	showCombatStatistics = true
+	#Shows the weapon chronicle (first bearer, favored foes, mastery and milestones) in the expanded tooltip.
+	showChronicle = true
+	#Number of segments in the tooltip progress bar.
+	# Default: 16
+	# Range: 4 ~ 40
+	progressBarSegments = 16
+	#Display-only preset: default, high_contrast
+	colors = "default"
+	#Hex RGB display color, for example #FFD166.
+	levelColor = "#FFD166"
+	#Hex RGB display color, for example #FFD166.
+	maxLevelColor = "#FF8A24"
+	#Hex RGB display color, for example #FFD166.
+	relicColor = "#F0A04B"
+	#Hex RGB display color, for example #FFD166.
+	legacyColor = "#FFD76A"
+	#Hex RGB display color, for example #FFD166.
+	progressFilledColor = "#45D6A5"
+	#Hex RGB display color, for example #FFD166.
+	progressEmptyColor = "#3D4A5C"
+	#Hex RGB display color, for example #FFD166.
+	detailColor = "#A9B7C8"
+	#Replaces the eligible weapon's green vanilla Attack Damage line with its level-adjusted value.
+	updateVanillaAttackDamageLine = true
+	#Shows the level-adjusted damage preview for every eligible weapon. Ranged previews use a fully drawn standard-arrow shot.
+	showRangedDamageMultiplier = true
+	#Replaces the eligible armor's green vanilla Armor line with its level-adjusted value.
+	updateVanillaArmorLine = true
+	#Display-only format: base_plus_bonus or total.
+	attackDamageDisplayFormat = "total"
+
+[visual]
+	#Colors an item's name as it approaches the level cap: green at 10%, aqua at 25%, purple at 50% and gold at 100%.
+	milestoneNameColors = true
+	#Relic and Legacy items show an amber aura: pulsing corner brackets in inventories (with a circling spark for Legacy) and amber dust rising from the hand of players holding them.
+	identityAura = true
+
+[notification]
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	levelUpSoundVolume = 1.0
+	#Shows the compact level seal above the hotbar when the server notification mode is seal.
+	levelUpOverlayEnabled = true
+	#Plays the client-side level-up sound.
+	levelUpSoundEnabled = true
+	#Shows the exact item XP awarded by a kill above the hotbar.
+	killXpOverlayEnabled = true
+	#How long the kill XP notification stays on screen.
+	# Default: 1200
+	# Range: 400 ~ 5000
+	killXpOverlayDurationMs = 1200
+	#Shows an action bar warning when a weapon, tool, or armor item is close to breaking.
+	showLowDurabilityWarning = true
+	#How long the compact level seal stays on screen. Values are in milliseconds.
+	# Default: 5000
+	# Range: 3000 ~ 10000
+	levelUpOverlayDurationMs = 5000
+
+[interaction]
+	#Allows Shift + middle click on an eligible item to share it in chat.
+	chatShareEnabled = true
+
+[menu]
+	#Adds the compact Weapon Leveling button to the pause menu.
+	showPauseSettingsButton = true
+	#Distance from the pause menu's right edge for the compact settings button.
+	# Default: 8
+	# Range: 0 ~ 100
+	pauseSettingsButtonRightOffset = 8
+	#Distance from the pause menu's top edge for the compact settings button.
+	# Default: 8
+	# Range: 0 ~ 100
+	pauseSettingsButtonTopOffset = 8

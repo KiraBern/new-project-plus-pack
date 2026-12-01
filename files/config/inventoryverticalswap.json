@@ -1,0 +1,10 @@
+{
+  "_comment_numberKeyHoldTime": "数字键长按判定所需的时间（毫秒）。数值越小触发越快。",
+  "_comment_swapKeyNumber": "是否启用长按数字快捷键1-9来打开垂直菜单 (true/false)",
+  "scrollMode": 1,
+  "showName": true,
+  "swapKeyNumber": true,
+  "numberKeyHoldTime": 200,
+  "animationSpeed": 150,
+  "staggerDelay": 60
+}

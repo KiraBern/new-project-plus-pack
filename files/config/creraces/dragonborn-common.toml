@@ -1,0 +1,57 @@
+["Fire Dragonborn"]
+	#Allow the Fire Dragonborn? (True)
+	FireDragonbornAllow = true
+	#Fire Dragonborn A1 cooldown (180.0)
+	FireDragonbornA1 = 180.0
+	#Fire Dragonborn A2 cooldown (0.0)
+	FireDragonbornA2 = 0.0
+	#Fire Dragonborn A3 cooldown (0.0)
+	FireDragonbornA3 = 0.0
+	#Fire Dragonborn A4 cooldown (0.0)
+	FireDragonbornA4 = 0.0
+
+["Ice Dragonborn"]
+	#Allow the Ice Dragonborn? (True)
+	IceDragonbornAllow = true
+	#Ice Dragonborn A1 cooldown (180.0)
+	IceDragonbornA1 = 180.0
+	#Ice Dragonborn A2 cooldown (0.0)
+	IceDragonbornA2 = 0.0
+	#Ice Dragonborn A3 cooldown (0.0)
+	IceDragonbornA3 = 0.0
+	#Ice Dragonborn A4 cooldown (0.0)
+	IceDragonbornA4 = 0.0
+
+["Earth Dragonborn"]
+	#Allow the Earth Dragonborn? (True)
+	EarthDragonbornAllow = true
+	#Earth Dragonborn A1 cooldown (180.0)
+	EarthDragonbornA1 = 180.0
+	#Earth Dragonborn A2 cooldown (0.0)
+	EarthDragonbornA2 = 0.0
+	#Earth Dragonborn A3 cooldown (0.0)
+	EarthDragonbornA3 = 0.0
+	#Earth Dragonborn A4 cooldown (0.0)
+	EarthDragonbornA4 = 0.0
+
+["Storm Dragonborn"]
+	#Allow the Storm Dragonborn? (True)
+	StormDragonbornAllow = true
+	#Storm Dragonborn A1 cooldown (180.0)
+	StormDragonbornA1 = 180.0
+	#Storm Dragonborn A2 cooldown (0.0)
+	StormDragonbornA2 = 0.0
+	#Storm Dragonborn A3 cooldown (0.0)
+	StormDragonbornA3 = 0.0
+	#Storm Dragonborn A4 cooldown (0.0)
+	StormDragonbornA4 = 0.0
+
+[General]
+	#Dragonborn Passive cooldown (60.0)
+	DragonbornPassive = 60.0
+	#Dragonborn HP Modifier (0.0)
+	DragonbornHP = 0.0
+	#Dragonborn Height Modifier (0.0)
+	DragonbornHeight = 0.0
+	#Dragonborn Width Modifier (0.0)
+	DragonbornWidth = 0.0

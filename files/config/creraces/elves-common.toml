@@ -1,0 +1,39 @@
+[Elf]
+	#Allow the Elf? (True)
+	ElfAllow = true
+	#Elf Passive cooldown (0.0)
+	ElfPassive = 0.0
+	#Elf A1 cooldown (280.0)
+	ElfA1 = 280.0
+	#Elf A2 cooldown (280.0)
+	ElfA2 = 280.0
+	#Elf A3 cooldown (400.0)
+	ElfA3 = 400.0
+	#Elf A4 cooldown (600.0)
+	ElfA4 = 600.0
+	#Elf HP Modifier (0.0)
+	ElfHP = 0.0
+	#Elf Height Modifier (0.1)
+	ElfHeight = 0.1
+	#Elf Width Modifier (0.0)
+	ElfWidth = 0.0
+
+[Velox]
+	#Allow the Velox? (True)
+	VeloxAllow = true
+	#Velox Passive cooldown (12.0)
+	VeloxPassive = 12.0
+	#Velox A1 cooldown (100.0)
+	VeloxA1 = 100.0
+	#Velox A2 cooldown (80.0)
+	VeloxA2 = 80.0
+	#Velox A3 cooldown (0.0)
+	VeloxA3 = 0.0
+	#Velox A4 cooldown (0.0)
+	VeloxA4 = 0.0
+	#Velox HP Modifier (0.0)
+	VeloxHP = 0.0
+	#Velox Height Modifier (0.1)
+	VeloxHeight = 0.1
+	#Velox Width Modifier (0.0)
+	VeloxWidth = 0.0
