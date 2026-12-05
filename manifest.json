@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "new-project-plus",
  "name": "New Project+",
- "version": "1.0.2",
- "built": "2026-12-01T17:49:18+00:00",
+ "version": "1.0.3",
+ "built": "2026-12-05T12:04:59+00:00",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -28,8 +28,11 @@
   "name": "Сервер Minecraft new",
   "address": "94.247.129.206:25565"
  },
- "launcher": null,
- "changelog": "Версия 1.0.2\n• Исправлен запуск игры (в 1.0.1 по ошибке была указана неверная версия NeoForge).\n\nВерсия 1.0.1\n• Основной сервер: «Сервер Minecraft new» (94.247.129.206). Старые серверы убраны из списка по умолчанию, автоподключение ведёт на новый сервер.\n\nВерсия 1.0.0\n• Свой лаунчер: проверка файлов, автообновление сборки, профили под слабый/средний/мощный ПК.\n• Производительность: вход в мир в 2 раза быстрее, памяти нужно на 58% меньше, FPS +27%, фризов вдвое меньше.\n• WorldEdit теперь по желанию (галочка в лаунчере): экономит 4 ГБ ОЗУ. На сервере работает как прежде.\n• +7 оптимизирующих модов: Dynamic FPS, MoreCulling, BadOptimizations, Particle Core, ModelFix, Fast IP Ping, Krypton FNP.\n• Исправлено: блоки Create: Tracks снова дропаются при ломании; сундуки в структурах Aeronautics и раздатчики Valhelsia больше не пустые; очистка сущностей снова убирает яйца и огненные шары.",
+ "launcher": {
+  "version": "1.1.0",
+  "url": "https://github.com/KiraBern/new-project-plus-pack/releases/latest"
+ },
+ "changelog": "Версия 1.0.3.\n• Полноэкранный режим без рамки (мод Cubes Without Borders): игра больше не сворачивается, когда переключаешься на другое окно или второй монитор.\n• Новый лаунчер (скачайте заново): папка «Мои моды» для своих клиентских модов, выбор папки установки игры, прокрутка панели настроек.\n• Удалены моды на усложнение системы еды.\n\nВерсия 1.0.2\n• Исправлен запуск игры (в 1.0.1 по ошибке была указана неверная версия NeoForge).\n\nВерсия 1.0.1\n• Основной сервер: «Сервер Minecraft new» (94.247.129.206). Старые серверы убраны из списка по умолчанию, автоподключение ведёт на новый сервер.\n\nВерсия 1.0.0\n• Свой лаунчер: проверка файлов, автообновление сборки, профили под слабый/средний/мощный ПК.\n• Производительность: вход в мир в 2 раза быстрее, памяти нужно на 58% меньше, FPS +27%, фризов вдвое меньше.\n• WorldEdit теперь по желанию (галочка в лаунчере): экономит 4 ГБ ОЗУ. На сервере работает как прежде.\n• +7 оптимизирующих модов: Dynamic FPS, MoreCulling, BadOptimizations, Particle Core, ModelFix, Fast IP Ping, Krypton FNP.\n• Исправлено: блоки Create: Tracks снова дропаются при ломании; сундуки в структурах Aeronautics и раздатчики Valhelsia больше не пустые; очистка сущностей снова убирает яйца и огненные шары.",
  "cleanDirs": [
   "mods"
  ],
@@ -500,7 +503,7 @@
   },
   {
    "path": "config/bettervillage_1.properties",
-   "sha1": "bd1e1d3b2b46c9af9dea5a9eb421aed627df3054",
+   "sha1": "d0d8924ac1a440051d107c5c4a9d18cdf177c7a4",
    "size": 270,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/bettervillage_1.properties",
@@ -1516,7 +1519,7 @@
   },
   {
    "path": "config/fabric/indigo-renderer.properties",
-   "sha1": "25e814f72b8384ded3556301c831ae98be55101e",
+   "sha1": "fba72ef2f1d9939cebfff5bd0fe405db2879961a",
    "size": 290,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/fabric/indigo-renderer.properties",
@@ -1756,7 +1759,7 @@
   },
   {
    "path": "config/iris.properties",
-   "sha1": "87ed609dd3e2b6d7cf2a603fa6d687c86b61cca0",
+   "sha1": "cb61bcd55905dff3401606c4aa4bc5fdb9954178",
    "size": 305,
    "mode": "seed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/iris.properties",
@@ -1972,7 +1975,7 @@
   },
   {
    "path": "config/libraryferret_1.properties",
-   "sha1": "1a6e1e6823351a68446c14e9deb4ce23acdb0286",
+   "sha1": "969703f187bb3f10c076ae9b2ab569a744d7cea5",
    "size": 193,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/libraryferret_1.properties",
@@ -3627,14 +3630,6 @@
    "source": "curseforge"
   },
   {
-   "path": "mods/appleseed-3.0.2-1.21.1.jar",
-   "sha1": "974d06328051be3985212a6377bf7fdfff64543b",
-   "size": 239808,
-   "mode": "managed",
-   "url": "https://edge.forgecdn.net/files/8573/582/appleseed-3.0.2-1.21.1.jar",
-   "source": "curseforge"
-  },
-  {
    "path": "mods/archers-neoforge-3.1.3+1.21.1.jar",
    "sha1": "75164980b2e88b5a1f1fffb7fdcffb51d2f7d8a4",
    "size": 903289,
@@ -4291,6 +4286,14 @@
    "source": "curseforge"
   },
   {
+   "path": "mods/cwb-5.0.0+1.21.0.neoforge.jar",
+   "sha1": "79ac03f9a6928cfb3e4b20b43d4ae1203e73dd2a",
+   "size": 88984,
+   "mode": "managed",
+   "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/fmf8ZA2N/cwb-5.0.0%2B1.21.0.neoforge.jar",
+   "source": "modrinth"
+  },
+  {
    "path": "mods/domum-ornamentum-1.0.236-snapshot-main.jar",
    "sha1": "31b16b65eb0cc26473bcd607b1c7f386aa99680f",
    "size": 1151579,
@@ -4739,14 +4742,6 @@
    "source": "curseforge"
   },
   {
-   "path": "mods/mindful_eating-2.1.1-1.21.1.jar",
-   "sha1": "0b7e87aeb3905feeee1fb05363bb8c2fab373951",
-   "size": 56295,
-   "mode": "managed",
-   "url": "https://edge.forgecdn.net/files/8643/6/mindful_eating-2.1.1-1.21.1.jar",
-   "source": "curseforge"
-  },
-  {
    "path": "mods/minecolonies-1.1.1403-1.21.1.jar",
    "sha1": "3be2b5521f45271c77671673e834c57c2296d3e4",
    "size": 78325447,
@@ -5139,14 +5134,6 @@
    "source": "curseforge"
   },
   {
-   "path": "mods/spiceoflife_classic-neoforge-2.15+1.21.1.jar",
-   "sha1": "bdcd32df205aee982a62c6a4b072af3f1e400cc0",
-   "size": 114567,
-   "mode": "managed",
-   "url": "https://edge.forgecdn.net/files/8832/120/spiceoflife_classic-neoforge-2.15%2b1.21.1.jar",
-   "source": "curseforge"
-  },
-  {
    "path": "mods/stellarcreateoptimization-neoforge-1.21.1-1.1.1.jar",
    "sha1": "a3994907f70d35f7149dd6511cf9a7e7134460b5",
    "size": 2571906,
@@ -5429,7 +5416,7 @@
   },
   {
    "path": "options.txt",
-   "sha1": "6bf27f6edde43c97cb14fafa5264361076fa4733",
+   "sha1": "5b49708b99452dee6422b9f400373bd684373fe7",
    "size": 16543,
    "mode": "seed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/options.txt",
