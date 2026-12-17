@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "new-project-plus",
  "name": "New Project+",
- "version": "1.0.3",
- "built": "2026-12-05T12:04:59+00:00",
+ "version": "1.0.5",
+ "built": "2026-12-17T19:00:37+00:00",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -32,7 +32,7 @@
   "version": "1.1.0",
   "url": "https://github.com/KiraBern/new-project-plus-pack/releases/latest"
  },
- "changelog": "Версия 1.0.3.\n• Полноэкранный режим без рамки (мод Cubes Without Borders): игра больше не сворачивается, когда переключаешься на другое окно или второй монитор.\n• Новый лаунчер (скачайте заново): папка «Мои моды» для своих клиентских модов, выбор папки установки игры, прокрутка панели настроек.\n• Удалены моды на усложнение системы еды.\n\nВерсия 1.0.2\n• Исправлен запуск игры (в 1.0.1 по ошибке была указана неверная версия NeoForge).\n\nВерсия 1.0.1\n• Основной сервер: «Сервер Minecraft new» (94.247.129.206). Старые серверы убраны из списка по умолчанию, автоподключение ведёт на новый сервер.\n\nВерсия 1.0.0\n• Свой лаунчер: проверка файлов, автообновление сборки, профили под слабый/средний/мощный ПК.\n• Производительность: вход в мир в 2 раза быстрее, памяти нужно на 58% меньше, FPS +27%, фризов вдвое меньше.\n• WorldEdit теперь по желанию (галочка в лаунчере): экономит 4 ГБ ОЗУ. На сервере работает как прежде.\n• +7 оптимизирующих модов: Dynamic FPS, MoreCulling, BadOptimizations, Particle Core, ModelFix, Fast IP Ping, Krypton FNP.\n• Исправлено: блоки Create: Tracks снова дропаются при ломании; сундуки в структурах Aeronautics и раздатчики Valhelsia больше не пустые; очистка сущностей снова убирает яйца и огненные шары.",
+ "changelog": "Версия 1.0.5\n• удалено: connector-2.0.0-beta.17+1.21.1-full \n• удалено: ConnectorExtras-1.12.1+1.21.1 \n\n• добавлено: [TaCZ] Timeless and Classics Zero Guns  \n• добавлено: [TACZ] LesRaisins Tactical Equipements  \n• добавлено: Create: Loconautics  \n• добавлено: Create: Aeroworks \n• добавлено: CC-Aeroworks \n• добавлено: мод для авторизации \n• добавлено: кастомный мод для отображения кирилицы в CC:Tweaked\n\nВерсия 1.0.4\n• Профили «Средний ПК» и «Мощный ПК» теперь возвращают полную графику (листва, погода, облака, VSync), если до этого был выбран «Слабый ПК». У кого выбран мощный или средний профиль, настройки применятся заново один раз.\n\nВерсия 1.0.3.\n• Полноэкранный режим без рамки (мод Cubes Without Borders): игра больше не сворачивается, когда переключаешься на другое окно или второй монитор.\n• Новый лаунчер (скачайте заново): папка «Мои моды» для своих клиентских модов, выбор папки установки игры, прокрутка панели настроек.\n• Удалены моды на усложнение системы еды.\n\nВерсия 1.0.2\n• Исправлен запуск игры (в 1.0.1 по ошибке была указана неверная версия NeoForge).\n\nВерсия 1.0.1\n• Основной сервер: «Сервер Minecraft new» (94.247.129.206). Старые серверы убраны из списка по умолчанию, автоподключение ведёт на новый сервер.\n\nВерсия 1.0.0\n• Свой лаунчер: проверка файлов, автообновление сборки, профили под слабый/средний/мощный ПК.\n• Производительность: вход в мир в 2 раза быстрее, памяти нужно на 58% меньше, FPS +27%, фризов вдвое меньше.\n• WorldEdit теперь по желанию (галочка в лаунчере): экономит 4 ГБ ОЗУ. На сервере работает как прежде.\n• +7 оптимизирующих модов: Dynamic FPS, MoreCulling, BadOptimizations, Particle Core, ModelFix, Fast IP Ping, Krypton FNP.\n• Исправлено: блоки Create: Tracks снова дропаются при ломании; сундуки в структурах Aeronautics и раздатчики Valhelsia больше не пустые; очистка сущностей снова убирает яйца и огненные шары.",
  "cleanDirs": [
   "mods"
  ],
@@ -79,8 +79,8 @@
   },
   {
    "path": "config/DistantHorizons.toml",
-   "sha1": "e613e09122c80d860388129145eea0047177bfd9",
-   "size": 37984,
+   "sha1": "cf1e534e52be046f344640ed03cb4b8c7ae33358",
+   "size": 37985,
    "mode": "seed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/DistantHorizons.toml",
    "source": "self"
@@ -91,6 +91,14 @@
    "size": 135,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/MouseTweaks.cfg",
+   "source": "self"
+  },
+  {
+   "path": "config/acceleratedrendering-client.toml",
+   "sha1": "8a40ec63b6c9fb77d34aa5176a51e4fcb20ecae9",
+   "size": 29628,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/acceleratedrendering-client.toml",
    "source": "self"
   },
   {
@@ -171,6 +179,22 @@
    "size": 24769,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/aerowarptics-server.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/aeroworks-client.toml",
+   "sha1": "beed62e0c620b1dd5f4dc6a2584d321f965af453",
+   "size": 291,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/aeroworks-client.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/aeroworks-common.toml",
+   "sha1": "91f1c73489d3fe6ed8d55b06646fc70114a98e02",
+   "size": 2769,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/aeroworks-common.toml",
    "source": "self"
   },
   {
@@ -503,7 +527,7 @@
   },
   {
    "path": "config/bettervillage_1.properties",
-   "sha1": "d0d8924ac1a440051d107c5c4a9d18cdf177c7a4",
+   "sha1": "10d184c14762583f920db19fa8b559a232f543a2",
    "size": 270,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/bettervillage_1.properties",
@@ -563,6 +587,14 @@
    "size": 30664,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/cataclysm-common.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/cc_aeroworks-client.toml",
+   "sha1": "b77950c217456364f918bf82d47bbec44c872ab3",
+   "size": 501,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/cc_aeroworks-client.toml",
    "source": "self"
   },
   {
@@ -1519,7 +1551,7 @@
   },
   {
    "path": "config/fabric/indigo-renderer.properties",
-   "sha1": "fba72ef2f1d9939cebfff5bd0fe405db2879961a",
+   "sha1": "b12cb0682ee2faabdc3db92feb407cce9a93d991",
    "size": 290,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/fabric/indigo-renderer.properties",
@@ -1631,7 +1663,7 @@
   },
   {
    "path": "config/ftblibrary-client.snbt",
-   "sha1": "8053a883704f0ca1695de3a10da002d73e647584",
+   "sha1": "2dcbc61b98effd6e74ea53370ae5b0d5f2e13eb5",
    "size": 1720,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/ftblibrary-client.snbt",
@@ -1759,7 +1791,7 @@
   },
   {
    "path": "config/iris.properties",
-   "sha1": "cb61bcd55905dff3401606c4aa4bc5fdb9954178",
+   "sha1": "e18c390f71a2775d871bd1482dc67053ce61ceaf",
    "size": 305,
    "mode": "seed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/iris.properties",
@@ -1855,8 +1887,8 @@
   },
   {
    "path": "config/jei/client/ingredient-list-mod-sort-order.ini",
-   "sha1": "be0363279d112fdfe699ddc9c07a93343e58da60",
-   "size": 2892,
+   "sha1": "538b0ca1be960de3ca5bde2d5fc71869cd4eaae5",
+   "size": 3041,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/jei/client/ingredient-list-mod-sort-order.ini",
    "source": "self"
@@ -1871,8 +1903,8 @@
   },
   {
    "path": "config/jei/client/recipe-category-sort-order.ini",
-   "sha1": "016299e48bb7a8af8745086be07b526864268121",
-   "size": 4033,
+   "sha1": "b2299c217c266d0eabb870bf3bcab67c0f14c76f",
+   "size": 4315,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/jei/client/recipe-category-sort-order.ini",
    "source": "self"
@@ -1975,7 +2007,7 @@
   },
   {
    "path": "config/libraryferret_1.properties",
-   "sha1": "969703f187bb3f10c076ae9b2ab569a744d7cea5",
+   "sha1": "58d005067b9bc93c94c185dfed9b91e778ee79b6",
    "size": 193,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/libraryferret_1.properties",
@@ -2102,6 +2134,22 @@
    "source": "self"
   },
   {
+   "path": "config/loconautics-client.toml",
+   "sha1": "a53c5ebbefcd5e65ca2ed247eb75a6bd266fc1be",
+   "size": 845,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/loconautics-client.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/loconautics-experimental.toml",
+   "sha1": "a56f0261aff22e5c52c7f1bbf38d892b5818e7d0",
+   "size": 287,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/loconautics-experimental.toml",
+   "source": "self"
+  },
+  {
    "path": "config/lootr-client.toml",
    "sha1": "bdf2664a9c266bc275de77b91eb7fc3b7f7d37a3",
    "size": 1301,
@@ -2115,6 +2163,30 @@
    "size": 9040,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/lootr-common.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/lrtactical-client.toml",
+   "sha1": "d972934d20f28b5672b2c42915ba96c57632f6ca",
+   "size": 214,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/lrtactical-client.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/lrtactical-common.toml",
+   "sha1": "5ba9aa9cdc41405e52f92d7e8f9c1f20701e07d3",
+   "size": 373,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/lrtactical-common.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/lrtactical-server.toml",
+   "sha1": "f030dc46226304e80fd501f36298db5aa83c6fa1",
+   "size": 524,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/lrtactical-server.toml",
    "source": "self"
   },
   {
@@ -2598,6 +2670,14 @@
    "source": "self"
   },
   {
+   "path": "config/simplebedrockmodel-client.toml",
+   "sha1": "4db495255e45fc82f6408c8efed4ab2c478be9eb",
+   "size": 176,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/simplebedrockmodel-client.toml",
+   "source": "self"
+  },
+  {
    "path": "config/simulated-client.toml",
    "sha1": "ab18703bfa8de8df6bac639cfbb8892f27350067",
    "size": 1045,
@@ -2855,8 +2935,8 @@
   },
   {
    "path": "config/submarine_hull.json",
-   "sha1": "8bd2e497714f7ce5e3e8a413fc4a7678f5a713fe",
-   "size": 1501810,
+   "sha1": "e94f30cb813cceaa08628bd5286447131fe6be65",
+   "size": 1536677,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/submarine_hull.json",
    "source": "self"
@@ -2878,6 +2958,38 @@
    "source": "self"
   },
   {
+   "path": "config/tacz-client.toml",
+   "sha1": "c3b68150fb8ceac2116b49a514f99f526e9c53b8",
+   "size": 6340,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/tacz-client.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/tacz-common.toml",
+   "sha1": "053366d28f3ee9c92f96a3524e74436b1b5e120e",
+   "size": 4230,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/tacz-common.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/tacz-pre.toml",
+   "sha1": "00508fee6886dc4fb6271c76dab70ecf3cd05a4d",
+   "size": 218,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/tacz-pre.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/tacz-server.toml",
+   "sha1": "b781c991ce810845a3b5145ea4f27744c9739914",
+   "size": 3224,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/tacz-server.toml",
+   "source": "self"
+  },
+  {
    "path": "config/tectonic.json",
    "sha1": "a49cbe958d4c45c59783b426a5079ad83ed2a206",
    "size": 4366,
@@ -2891,6 +3003,14 @@
    "size": 988,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/terrablender.toml",
+   "source": "self"
+  },
+  {
+   "path": "config/teutonlib-client.toml",
+   "sha1": "c23261d15b4a362d794c490a6a3b6cd9337adb0b",
+   "size": 331,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/teutonlib-client.toml",
    "source": "self"
   },
   {
@@ -3111,7 +3231,7 @@
   },
   {
    "path": "config/worldedit/worldedit.properties",
-   "sha1": "769e5fb3b887c3fdec6186339083515861db0147",
+   "sha1": "2febfc30460bc4c9845043883df67002fea637c7",
    "size": 2546,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/worldedit/worldedit.properties",
@@ -3542,19 +3662,19 @@
    "source": "curseforge"
   },
   {
-   "path": "mods/YES_SB-1.0.16.jar",
-   "sha1": "f499614b5b81da462886b90f099352a77a4138f7",
-   "size": 150718,
-   "mode": "managed",
-   "url": "https://edge.forgecdn.net/files/8904/876/YES_SB-1.0.16.jar",
-   "source": "curseforge"
-  },
-  {
    "path": "mods/[neoforge]imst-2.2.1c.jar",
    "sha1": "9f281293eb19d0c7155147cd86d4f3d2c0807b37",
    "size": 460128,
    "mode": "managed",
    "url": "https://edge.forgecdn.net/files/7747/226/%5bneoforge%5dimst-2.2.1c.jar",
+   "source": "curseforge"
+  },
+  {
+   "path": "mods/acceleratedrendering-1.0.17-1.21.1-alpha.jar",
+   "sha1": "beacca12152928bcf18052bf80c1953211df6c03",
+   "size": 695165,
+   "mode": "managed",
+   "url": "https://edge.forgecdn.net/files/9944/351/acceleratedrendering-1.0.17-1.21.1-alpha.jar",
    "source": "curseforge"
   },
   {
@@ -3595,6 +3715,14 @@
    "size": 940554,
    "mode": "managed",
    "url": "https://edge.forgecdn.net/files/8787/426/aerowarptics-1.3.0.jar",
+   "source": "curseforge"
+  },
+  {
+   "path": "mods/aeroworks-1.5.0.jar",
+   "sha1": "a14ff1c30f3c824b36ee6e2e711a47fd537a5c5f",
+   "size": 790152,
+   "mode": "managed",
+   "url": "https://edge.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar",
    "source": "curseforge"
   },
   {
@@ -3804,6 +3932,22 @@
    "mode": "managed",
    "url": "https://edge.forgecdn.net/files/8200/620/castle_in_the_sky-1.21.1.1.jar",
    "source": "curseforge"
+  },
+  {
+   "path": "mods/cc-aeroworks-1.6.0.jar",
+   "sha1": "323bb6b008e75ca69736eb19b124caf53100c71f",
+   "size": 2650870,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/mods/cc-aeroworks-1.6.0.jar",
+   "source": "self"
+  },
+  {
+   "path": "mods/cc-cyrillic-1.2.0-neoforge-1.21.1.jar",
+   "sha1": "b299e1be5cb3304bb6755680d8d31297d818a136",
+   "size": 26552,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/mods/cc-cyrillic-1.2.0-neoforge-1.21.1.jar",
+   "source": "self"
   },
   {
    "path": "mods/cc-tweaked-1.21.1-forge-1.120.0.jar",
@@ -4718,11 +4862,27 @@
    "source": "curseforge"
   },
   {
+   "path": "mods/loconautics-0.1.4BETA.jar",
+   "sha1": "d79a687e210fa889a62d5b282ad4e48604d9732d",
+   "size": 5282590,
+   "mode": "managed",
+   "url": "https://edge.forgecdn.net/files/9821/427/loconautics-0.1.4BETA.jar",
+   "source": "curseforge"
+  },
+  {
    "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
    "sha1": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
    "size": 1075929,
    "mode": "managed",
    "url": "https://edge.forgecdn.net/files/8968/561/lootr-neoforge-1.21.1-1.11.38.127.jar",
+   "source": "curseforge"
+  },
+  {
+   "path": "mods/lrtactical-neoforge-1.21.1-0.4.4.jar",
+   "sha1": "3131b5a815e02cc1c7eaaa4322797ff49e7b913e",
+   "size": 6622898,
+   "mode": "managed",
+   "url": "https://edge.forgecdn.net/files/9627/914/lrtactical-neoforge-1.21.1-0.4.4.jar",
    "source": "curseforge"
   },
   {
@@ -4844,14 +5004,6 @@
    "mode": "managed",
    "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/2QF4NhZD/particle_core-0.3.3%2B1.21%2Bneoforge.jar",
    "source": "modrinth"
-  },
-  {
-   "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
-   "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
-   "size": 203149,
-   "mode": "managed",
-   "url": "https://edge.forgecdn.net/files/7389/814/player-animation-lib-forge-2.0.4%2b1.21.1.jar",
-   "source": "curseforge"
   },
   {
    "path": "mods/polylib-2100.1.0-build.183-neoforge.jar",
@@ -5182,12 +5334,28 @@
    "source": "curseforge"
   },
   {
+   "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+   "sha1": "8237c346cb4c4f5ef34e489d11fca1c4deae0753",
+   "size": 68563537,
+   "mode": "managed",
+   "url": "https://edge.forgecdn.net/files/10115/790/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+   "source": "curseforge"
+  },
+  {
    "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
    "sha1": "db15156eec4320c2997c4dd4948119472de01224",
    "size": 451757,
    "mode": "managed",
    "url": "https://edge.forgecdn.net/files/8855/43/tectonic-3.0.28-neoforge-21.1.jar",
    "source": "curseforge"
+  },
+  {
+   "path": "mods/teutonlib-1.6.4.jar",
+   "sha1": "42fa56370f85f04519d9c899cd93602c98353f48",
+   "size": 1680093,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/mods/teutonlib-1.6.4.jar",
+   "source": "self"
   },
   {
    "path": "mods/the-leveling-neoforge-1.21.1-1.2.0.jar",
@@ -5598,7 +5766,10 @@
       "mipmapLevels": "4",
       "biomeBlendRadius": "1",
       "entityShadows": "true",
-      "entityDistanceScaling": "1.0"
+      "entityDistanceScaling": "1.0",
+      "renderClouds": "\"true\"",
+      "maxFps": "260",
+      "enableVsync": "true"
      }
     },
     {
@@ -5606,7 +5777,8 @@
      "format": "json",
      "set": {
       "quality.leaves_quality": "\"DEFAULT\"",
-      "quality.weather_quality": "\"DEFAULT\""
+      "quality.weather_quality": "\"DEFAULT\"",
+      "quality.enable_vignette": "true"
      }
     },
     {
@@ -5628,7 +5800,8 @@
       "enableSsao": "false"
      }
     }
-   ]
+   ],
+   "revision": 2
   },
   {
    "id": "high",
@@ -5646,7 +5819,20 @@
       "particles": "0",
       "mipmapLevels": "4",
       "biomeBlendRadius": "2",
-      "entityShadows": "true"
+      "entityShadows": "true",
+      "entityDistanceScaling": "1.0",
+      "renderClouds": "\"true\"",
+      "maxFps": "260",
+      "enableVsync": "true"
+     }
+    },
+    {
+     "file": "config/sodium-options.json",
+     "format": "json",
+     "set": {
+      "quality.leaves_quality": "\"DEFAULT\"",
+      "quality.weather_quality": "\"DEFAULT\"",
+      "quality.enable_vignette": "true"
      }
     },
     {
@@ -5661,7 +5847,8 @@
       "enableSsao": "true"
      }
     }
-   ]
+   ],
+   "revision": 2
   },
   {
    "id": "custom",

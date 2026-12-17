@@ -1,0 +1,6 @@
+[computerUi]
+	#Show TeutonLib's extra Sources and Channels tabs on CC block computers.
+	#Also used by the example addon screen. Addons control their own custom workspaces.
+	#Does not disable channel storage, Lua APIs or Peripheral Links.
+	#Changes apply to open computer screens when this config is reloaded.
+	enabled = true
