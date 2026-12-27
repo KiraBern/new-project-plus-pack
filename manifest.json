@@ -2,8 +2,8 @@
  "schema": 1,
  "id": "new-project-plus",
  "name": "New Project+",
- "version": "1.0.5",
- "built": "2026-12-17T19:00:37+00:00",
+ "version": "1.0.6",
+ "built": "2026-12-27T19:34:36+00:00",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -12,7 +12,7 @@
  "java": {
   "major": 21,
   "memory": {
-   "minMb": 4096,
+   "minMb": 5120,
    "recommendedMb": 8192
   },
   "jvmArgs": [
@@ -29,10 +29,10 @@
   "address": "94.247.129.206:25565"
  },
  "launcher": {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "url": "https://github.com/KiraBern/new-project-plus-pack/releases/latest"
  },
- "changelog": "Версия 1.0.5\n• удалено: connector-2.0.0-beta.17+1.21.1-full \n• удалено: ConnectorExtras-1.12.1+1.21.1 \n\n• добавлено: [TaCZ] Timeless and Classics Zero Guns  \n• добавлено: [TACZ] LesRaisins Tactical Equipements  \n• добавлено: Create: Loconautics  \n• добавлено: Create: Aeroworks \n• добавлено: CC-Aeroworks \n• добавлено: мод для авторизации \n• добавлено: кастомный мод для отображения кирилицы в CC:Tweaked\n\nВерсия 1.0.4\n• Профили «Средний ПК» и «Мощный ПК» теперь возвращают полную графику (листва, погода, облака, VSync), если до этого был выбран «Слабый ПК». У кого выбран мощный или средний профиль, настройки применятся заново один раз.\n\nВерсия 1.0.3.\n• Полноэкранный режим без рамки (мод Cubes Without Borders): игра больше не сворачивается, когда переключаешься на другое окно или второй монитор.\n• Новый лаунчер (скачайте заново): папка «Мои моды» для своих клиентских модов, выбор папки установки игры, прокрутка панели настроек.\n• Удалены моды на усложнение системы еды.\n\nВерсия 1.0.2\n• Исправлен запуск игры (в 1.0.1 по ошибке была указана неверная версия NeoForge).\n\nВерсия 1.0.1\n• Основной сервер: «Сервер Minecraft new» (94.247.129.206). Старые серверы убраны из списка по умолчанию, автоподключение ведёт на новый сервер.\n\nВерсия 1.0.0\n• Свой лаунчер: проверка файлов, автообновление сборки, профили под слабый/средний/мощный ПК.\n• Производительность: вход в мир в 2 раза быстрее, памяти нужно на 58% меньше, FPS +27%, фризов вдвое меньше.\n• WorldEdit теперь по желанию (галочка в лаунчере): экономит 4 ГБ ОЗУ. На сервере работает как прежде.\n• +7 оптимизирующих модов: Dynamic FPS, MoreCulling, BadOptimizations, Particle Core, ModelFix, Fast IP Ping, Krypton FNP.\n• Исправлено: блоки Create: Tracks снова дропаются при ломании; сундуки в структурах Aeronautics и раздатчики Valhelsia больше не пустые; очистка сущностей снова убирает яйца и огненные шары.",
+ "changelog": "Версия 1.0.6\n• модельки Custom Player Models (папка player_models) теперь скачиваются всем автоматически; свои модели игроков не удаляются\n• выбранная моделька больше не сбрасывается при запуске\n• минимум памяти поднят до 5 ГБ (на 4 ГБ игра зависала после загрузки)\n• новый лаунчер 1.2.0: проверка Java, предупреждение о нехватке ОЗУ, кнопка «Отчёт о проблеме»\n\nВерсия 1.0.5\n• удалено: connector-2.0.0-beta.17+1.21.1-full \n• удалено: ConnectorExtras-1.12.1+1.21.1 \n\n• добавлено: [TaCZ] Timeless and Classics Zero Guns  \n• добавлено: [TACZ] LesRaisins Tactical Equipements  \n• добавлено: Create: Loconautics  \n• добавлено: Create: Aeroworks \n• добавлено: CC-Aeroworks \n• добавлено: мод для авторизации \n• добавлено: кастомный мод для отображения кирилицы в CC:Tweaked\n\nВерсия 1.0.4\n• Профили «Средний ПК» и «Мощный ПК» теперь возвращают полную графику (листва, погода, облака, VSync), если до этого был выбран «Слабый ПК». У кого выбран мощный или средний профиль, настройки применятся заново один раз.\n\nВерсия 1.0.3.\n• Полноэкранный режим без рамки (мод Cubes Without Borders): игра больше не сворачивается, когда переключаешься на другое окно или второй монитор.\n• Новый лаунчер (скачайте заново): папка «Мои моды» для своих клиентских модов, выбор папки установки игры, прокрутка панели настроек.\n• Удалены моды на усложнение системы еды.\n\nВерсия 1.0.2\n• Исправлен запуск игры (в 1.0.1 по ошибке была указана неверная версия NeoForge).\n\nВерсия 1.0.1\n• Основной сервер: «Сервер Minecraft new» (94.247.129.206). Старые серверы убраны из списка по умолчанию, автоподключение ведёт на новый сервер.\n\nВерсия 1.0.0\n• Свой лаунчер: проверка файлов, автообновление сборки, профили под слабый/средний/мощный ПК.\n• Производительность: вход в мир в 2 раза быстрее, памяти нужно на 58% меньше, FPS +27%, фризов вдвое меньше.\n• WorldEdit теперь по желанию (галочка в лаунчере): экономит 4 ГБ ОЗУ. На сервере работает как прежде.\n• +7 оптимизирующих модов: Dynamic FPS, MoreCulling, BadOptimizations, Particle Core, ModelFix, Fast IP Ping, Krypton FNP.\n• Исправлено: блоки Create: Tracks снова дропаются при ломании; сундуки в структурах Aeronautics и раздатчики Valhelsia больше не пустые; очистка сущностей снова убирает яйца и огненные шары.",
  "cleanDirs": [
   "mods"
  ],
@@ -527,7 +527,7 @@
   },
   {
    "path": "config/bettervillage_1.properties",
-   "sha1": "10d184c14762583f920db19fa8b559a232f543a2",
+   "sha1": "b5f07b68c99418e120de124ae0b01bdf5f81bbb4",
    "size": 270,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/bettervillage_1.properties",
@@ -699,14 +699,6 @@
    "size": 1092,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/corpse-server.toml",
-   "source": "self"
-  },
-  {
-   "path": "config/cpm.json",
-   "sha1": "3bdceac0771f57ff09f9cadf92b8ac13c154448d",
-   "size": 971,
-   "mode": "managed",
-   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/cpm.json",
    "source": "self"
   },
   {
@@ -1551,7 +1543,7 @@
   },
   {
    "path": "config/fabric/indigo-renderer.properties",
-   "sha1": "b12cb0682ee2faabdc3db92feb407cce9a93d991",
+   "sha1": "463e27a6c10823c149fe19a001832dc461bcb399",
    "size": 290,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/fabric/indigo-renderer.properties",
@@ -1791,7 +1783,7 @@
   },
   {
    "path": "config/iris.properties",
-   "sha1": "e18c390f71a2775d871bd1482dc67053ce61ceaf",
+   "sha1": "d16d835e969ab27ef8ff2aabe393676f75d1cfbe",
    "size": 305,
    "mode": "seed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/iris.properties",
@@ -2007,7 +1999,7 @@
   },
   {
    "path": "config/libraryferret_1.properties",
-   "sha1": "58d005067b9bc93c94c185dfed9b91e778ee79b6",
+   "sha1": "99bd94328558beadd6d120bd3dbb8d90182eced7",
    "size": 193,
    "mode": "managed",
    "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/config/libraryferret_1.properties",
@@ -5591,6 +5583,102 @@
    "source": "self"
   },
   {
+   "path": "player_models/Avrora.cpmproject",
+   "sha1": "ea430574afeea9664e58d7bb07c9f64b5a11a7b9",
+   "size": 53090,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Avrora.cpmproject",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Lyca Final Product.cpmproject",
+   "sha1": "72a50cb69d6280c466bcb1d839848110933ba9b4",
+   "size": 41962,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Lyca%20Final%20Product.cpmproject",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Lyca.cpmmodel",
+   "sha1": "9d64c94bfd03e6c41d367bae661beb4d4e02774a",
+   "size": 34794,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Lyca.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/MECHAAXOLOTL.cpmmodel",
+   "sha1": "69c54efc3fc7cb69a2a4b74c4e4940c0b8dd205a",
+   "size": 113901,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/MECHAAXOLOTL.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Mightyena.cpmmodel",
+   "sha1": "6f3adb695053f988ba2d69e5bee35f13d9b91c1d",
+   "size": 79176,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Mightyena.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Moth.cpmmodel",
+   "sha1": "2cbe508f067605101c111ac7cb2110acb6f09815",
+   "size": 37773,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Moth.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Nyafia Final Product.cpmproject",
+   "sha1": "984e359fad786000ae01cda49a1bc55365e13c81",
+   "size": 58785,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Nyafia%20Final%20Product.cpmproject",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Nyafia.cpmmodel",
+   "sha1": "2ea848cb5588860e1def5240c9479ab41f1aaa72",
+   "size": 41580,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Nyafia.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Phosphorus.cpmmodel",
+   "sha1": "58be1a0512f3018acad38dac26d041a9e1d05083",
+   "size": 64030,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Phosphorus.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Quibungo.cpmmodel",
+   "sha1": "103ca2873c403a2314468b8cf5534e72b33d794d",
+   "size": 67905,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Quibungo.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/Vodyanitsa.cpmmodel",
+   "sha1": "6fdb481731a1e95f9700cd247ffaa519cb45f641",
+   "size": 62105,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/Vodyanitsa.cpmmodel",
+   "source": "self"
+  },
+  {
+   "path": "player_models/cristal1.cpmmodel",
+   "sha1": "cfdbd8e5d563df79ffafcb71575d1a8c92d10c0a",
+   "size": 38809,
+   "mode": "managed",
+   "url": "https://raw.githubusercontent.com/KiraBern/new-project-plus-pack/main/files/player_models/cristal1.cpmmodel",
+   "source": "self"
+  },
+  {
    "path": "resourcepacks/Russian-Translations-All-20-Mods-1.21.1.zip",
    "sha1": "fd528786c429d398c1dbb8cd699c7280bc02d587",
    "size": 111210,
@@ -5680,8 +5768,8 @@
   {
    "id": "low",
    "name": "Слабый ПК",
-   "description": "Встроенная графика / 8 ГБ ОЗУ / 4 ядра. 4,5 ГБ памяти, сборщик G1 (на малой памяти он эффективнее ZGC), без шейдеров и LOD.",
-   "memoryMb": 4608,
+   "description": "Встроенная графика / 8 ГБ ОЗУ / 4 ядра. 5 ГБ памяти, сборщик G1 (на малой памяти он эффективнее ZGC), без шейдеров и LOD.",
+   "memoryMb": 5120,
    "edits": [
     {
      "file": "options.txt",
